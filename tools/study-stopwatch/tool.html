@@ -38,9 +38,16 @@
   <div class="stats">
     <div class="stat"><b id="weekTotal">0</b><small>{{t.weekTotal}}</small></div>
     <div class="stat"><b id="bestSub">-</b><small>{{t.bestSubject}}</small></div>
+    <div class="stat"><b id="monthTotal">0</b><small>{{t.monthTotal}}</small></div>
+    <div class="stat"><b id="streak">0</b><small>{{t.streak}}</small></div>
     <div class="week-box">
       <div class="week-head"><small>{{t.week}}</small><button class="link-btn" id="resetToday" type="button">{{t.resetToday}}</button></div>
       <div class="week" id="week"></div>
+    </div>
+    <div class="week-box heat-box">
+      <div class="week-head"><small>{{t.heat}}</small><button class="link-btn" id="exportCsv" type="button">⬇ {{t.exportCsv}}</button></div>
+      <div class="heat" id="heat"></div>
+      <div class="heat-legend"><span>{{t.heatLess}}</span><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>{{t.heatMore}}</span></div>
     </div>
   </div>
 </div>

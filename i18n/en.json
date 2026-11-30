@@ -376,11 +376,11 @@
       "nav": "Study Stopwatch",
       "icon": "⏱️",
       "group": "timer",
-      "title": "Study Stopwatch – Study Timer with Subject Tracking & Pomodoro Mode (Free)",
-      "description": "Free online study stopwatch and study timer. Tap a subject to start timing, switch with one tap, and see today's total, per-subject time and a 7-day chart. Optional Pomodoro mode (25/5 or 50/10). Keeps counting after a refresh.",
-      "h1": "Study Stopwatch",
-      "lead": "Tap a subject to start the clock and tap another to switch. Your study time for today and each subject adds up automatically. Turn on <strong>Pomodoro mode</strong> if you want a 25-minute focus / 5-minute break rhythm.",
-      "card": "Time each subject in one tap, with a Pomodoro mode and daily/weekly totals",
+      "title": "Study Hours Tracker by Subject – Free Study Stopwatch with Pomodoro (No Signup)",
+      "description": "Free study hours tracker in your browser. Tap a subject to start the study stopwatch and see today's total, a 7-day chart, this month's hours, your streak and a 12-week heatmap. Export to CSV. Optional Pomodoro mode. No signup.",
+      "h1": "Study Stopwatch & Study Hours Tracker",
+      "lead": "Tap a subject to start the clock and tap another to switch. Your study hours add up by subject and by day, with a weekly chart, a 12-week heatmap and your study streak. Turn on <strong>Pomodoro mode</strong> for 25/5 focus blocks. No account, nothing to install.",
+      "card": "Track study hours by subject, with a streak, a heatmap and Pomodoro mode",
       "ui": {
         "totalToday": "Studied today",
         "pickSubject": "Tap a subject to start timing",
@@ -412,12 +412,34 @@
           "Reading",
           "Writing",
           "Science"
-        ]
+        ],
+        "monthTotal": "This month",
+        "streak": "Study streak",
+        "streakDays": "{n} days",
+        "streakOne": "1 day",
+        "heat": "Study hours, last 12 weeks",
+        "heatLess": "Less",
+        "heatMore": "More",
+        "exportCsv": "Export CSV",
+        "csvHead": [
+          "Date",
+          "Subject",
+          "Minutes"
+        ],
+        "removedSub": "(removed subject)"
       },
       "sections": [
         {
           "h2": "Why time your study by subject?",
           "html": "<p>Hours at a desk aren't the same as hours of focused study. Timing only the minutes you actually work, subject by subject, shows how much you really studied today and where your time goes. Most people find one subject quietly getting far less time than they thought.</p>"
+        },
+        {
+          "h2": "What this study tracker records",
+          "html": "<ul><li><strong>Today</strong>: total study time and time per subject, live.</li><li><strong>Last 7 days</strong>: a bar chart with your weekly total and top subject.</li><li><strong>This month</strong>: hours logged since the 1st.</li><li><strong>Study streak</strong>: how many days in a row you've studied at least a minute.</li><li><strong>12-week heatmap</strong>: one square per day, darker on longer days, so gaps stand out.</li><li><strong>CSV export</strong>: date, subject and minutes for every day, ready for Excel or Google Sheets.</li></ul>"
+        },
+        {
+          "h2": "Study stopwatch, study timer or Pomodoro?",
+          "html": "<div class='table-scroll'><table><thead><tr><th>Tool</th><th>How it counts</th><th>Best when</th></tr></thead><tbody><tr><td>Study stopwatch (this page)</td><td>Counts up from zero, per subject</td><td>You don't know how long a task will take and want honest totals</td></tr><tr><td>Study timer</td><td>Counts down from a set length</td><td>You want a fixed stopping point, like a 45-minute practice test</td></tr><tr><td>Pomodoro</td><td>Repeats focus and break blocks (e.g. 25/5)</td><td>Starting is the hard part and you need a rhythm</td></tr></tbody></table></div><p>You don't have to choose: turn on Pomodoro mode here and the focus blocks still count toward each subject. For a plain countdown, use the <a href='/en/pomodoro-timer/'>Pomodoro timer</a> or the <a href='/en/exam-timer/'>exam timer</a>.</p>"
         },
         {
           "h2": "How to use it",
@@ -448,6 +470,14 @@
         {
           "q": "If I remove a subject, is its time deleted?",
           "a": "No. It disappears from the list but its logged time stays in your daily total and weekly chart."
+        },
+        {
+          "q": "How is the study streak counted, and can I export my study hours?",
+          "a": "Any day with at least one minute logged counts toward your streak. If you haven't started yet today, the streak from yesterday is kept until you study. The heatmap shows the last 12 weeks, one square per day, darker for longer study days. 'Export CSV' downloads a file with date, subject and minutes that opens in Excel or Google Sheets. Your browser keeps the last 120 days, so export now and then if you want a longer record."
+        },
+        {
+          "q": "Do I need an account?",
+          "a": "No. There's no sign-up and no app to install. It works in any modern browser on a computer or phone, and you can add it to your home screen."
         }
       ]
     },

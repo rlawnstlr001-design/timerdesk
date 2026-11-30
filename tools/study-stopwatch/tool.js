@@ -185,6 +185,51 @@
     $("#weekTotal").textContent = (sum / 60).toFixed(1) + T.hourUnit;
     var best = Object.keys(bySub).sort(function (a, b) { return bySub[b] - bySub[a]; })[0];
     $("#bestSub").textContent = best && subj(best) ? subj(best).name : "-";
+    renderLong(now);
+  }
+  /* ---------- 이번 달 합계 · 연속 공부일 · 최근 12주 히트맵 (11/30 영어 'study hours tracker' 겨냥) ---------- */
+  function dayMin(d) {
+    var lg = st.log[TD.dateKey(d)] || {}, s = 0;
+    Object.keys(lg).forEach(function (id) { s += lg[id]; });
+    return s / 60;
+  }
+  function renderLong(now) {
+    var ym = TD.dateKey(now).slice(0, 7), month = 0;
+    Object.keys(st.log).forEach(function (k) {
+      if (k.slice(0, 7) !== ym) return;
+      Object.keys(st.log[k]).forEach(function (id) { month += st.log[k][id]; });
+    });
+    $("#monthTotal").textContent = (month / 3600).toFixed(1) + T.hourUnit;
+    // 연속 공부일: 1분 이상 기록한 날이 이어진 수. 오늘 아직 안 했으면 어제부터 센다(오늘 하면 이어짐)
+    var n = (dayMin(now) >= 1 || st.run) ? 1 : 0, i = 1;
+    while (i < 120 && dayMin(new Date(now.getFullYear(), now.getMonth(), now.getDate() - i)) >= 1) { n++; i++; }
+    $("#streak").textContent = n === 1 ? T.streakOne : T.streakDays.replace("{n}", n);
+    // 12주 × 7일, 월요일 시작. 마지막 열에 오늘이 들어가고 오늘 뒤 칸은 비운다
+    var off = (now.getDay() + 6) % 7, startI = 7 * 11 + off, cells = [], fmt = new Intl.DateTimeFormat(TD.lang, { dateStyle: "medium" });
+    for (var j = startI; j > -(7 - off); j--) {
+      if (j < 0) { cells.push('<i class="none"></i>'); continue; }
+      var d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - j), m = Math.round(dayMin(d));
+      var lv = m < 1 ? 0 : m < 30 ? 1 : m < 60 ? 2 : m < 120 ? 3 : 4;
+      cells.push('<i class="l' + lv + (j === 0 ? " today" : "") + '" title="' + fmt.format(d) + " · " + m + T.minUnit + '"></i>');
+    }
+    $("#heat").innerHTML = cells.join("");
+  }
+  // 기록 내려받기: 날짜,과목,분 (엑셀에서 한글이 깨지지 않게 BOM)
+  function exportCsv() {
+    commit(); save();
+    var H = T.csvHead, rows = [H.join(",")], q = function (s) { return '"' + String(s).replace(/"/g, '""') + '"'; };
+    Object.keys(st.log).sort().forEach(function (k) {
+      Object.keys(st.log[k]).forEach(function (id) {
+        var s = subj(id), name = s ? s.name : (st.names && st.names[id]) || T.removedSub;
+        rows.push(k + "," + q(name) + "," + (st.log[k][id] / 60).toFixed(1));
+      });
+    });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["﻿" + rows.join("\r\n")], { type: "text/csv;charset=utf-8" }));
+    a.download = "study-log-" + TD.dateKey(new Date()) + ".csv";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    TD.track("export_csv", { rows: rows.length - 1 });
   }
   function renderAll() {
     $("#todayLabel").textContent = new Intl.DateTimeFormat(TD.lang, { dateStyle: "full" }).format(new Date());
@@ -197,6 +242,8 @@
     var del = e.target.closest("[data-del]");
     if (del) {
       if (confirm(T.removeConfirm)) {
+        var gone = subj(del.dataset.del);
+        if (gone) { st.names = st.names || {}; st.names[gone.id] = gone.name; } // CSV에 이름이 남도록
         st.subjects = st.subjects.filter(function (s) { return s.id !== del.dataset.del; });
         save(); renderAll();
       }
@@ -216,6 +263,7 @@
     save(); renderAll();
   });
   $("#mainBtn").addEventListener("click", toggleMain);
+  $("#exportCsv").addEventListener("click", exportCsv);
   $("#resetToday").addEventListener("click", function () {
     if (!confirm(T.resetConfirm)) return;
     if (st.run) st.run.since = Date.now();

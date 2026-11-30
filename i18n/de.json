@@ -417,7 +417,21 @@
           "Deutsch",
           "Englisch",
           "Biologie"
-        ]
+        ],
+        "monthTotal": "Diesen Monat",
+        "streak": "Lernserie",
+        "streakDays": "{n} Tage",
+        "streakOne": "1 Tag",
+        "heat": "Lernzeit, letzte 12 Wochen",
+        "heatLess": "Weniger",
+        "heatMore": "Mehr",
+        "exportCsv": "CSV exportieren",
+        "csvHead": [
+          "Datum",
+          "Fach",
+          "Minuten"
+        ],
+        "removedSub": "(entferntes Fach)"
       },
       "sections": [
         {
@@ -453,6 +467,10 @@
         {
           "q": "Wird die Zeit gelöscht, wenn ich ein Fach entferne?",
           "a": "Nein. Das Fach verschwindet aus der Liste, die erfasste Zeit bleibt aber in der Tagessumme und im Wochendiagramm."
+        },
+        {
+          "q": "Wie wird die Lernserie gezählt, und kann ich meine Lernzeit exportieren?",
+          "a": "Jeder Tag mit mindestens einer erfassten Minute zählt zur Serie. Hast du heute noch nicht angefangen, bleibt die Serie bis gestern erhalten, bis du lernst. Die Übersicht zeigt die letzten 12 Wochen, ein Feld pro Tag – je dunkler, desto länger gelernt. 'CSV exportieren' speichert eine Datei mit Datum, Fach und Minuten, die sich in Excel oder Google Sheets öffnen lässt. Der Browser behält die letzten 120 Tage; exportiere also ab und zu, wenn du einen längeren Verlauf möchtest."
         }
       ]
     },

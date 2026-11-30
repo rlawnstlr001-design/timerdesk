@@ -417,7 +417,21 @@
           "Lengua",
           "Inglés",
           "Ciencias"
-        ]
+        ],
+        "monthTotal": "Este mes",
+        "streak": "Racha",
+        "streakDays": "{n} días",
+        "streakOne": "1 día",
+        "heat": "Estudio, últimas 12 semanas",
+        "heatLess": "Menos",
+        "heatMore": "Más",
+        "exportCsv": "Descargar CSV",
+        "csvHead": [
+          "Fecha",
+          "Asignatura",
+          "Minutos"
+        ],
+        "removedSub": "(asignatura eliminada)"
       },
       "sections": [
         {
@@ -453,6 +467,10 @@
         {
           "q": "Si quito una asignatura, ¿se borra su tiempo?",
           "a": "No. Desaparece de la lista, pero su tiempo sigue en el total del día y en el gráfico semanal."
+        },
+        {
+          "q": "¿Cómo se cuenta la racha y puedo exportar mis horas de estudio?",
+          "a": "Cada día con al menos un minuto registrado suma a la racha. Si hoy aún no has empezado, la racha de ayer se mantiene hasta que estudies. El mapa muestra las últimas 12 semanas, un cuadro por día, más oscuro cuanto más estudiaste. 'Descargar CSV' guarda un archivo con fecha, asignatura y minutos que se abre en Excel o Google Sheets. El navegador conserva los últimos 120 días, así que descárgalo de vez en cuando si quieres un registro más largo."
         }
       ]
     },

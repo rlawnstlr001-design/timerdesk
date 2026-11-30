@@ -1,7 +1,7 @@
 {
 "/": {
-"hash": "d00b804989d6",
-"date": "2026-11-23"
+"hash": "66f30b7759ed",
+"date": "2026-11-30"
 },
 "/de/": {
 "hash": "8180e0d75bff",
@@ -40,56 +40,68 @@
 "date": "2026-11-09"
 },
 "/de/study-stopwatch/": {
-"hash": "880d633319ef",
-"date": "2026-11-09"
+"hash": "5f97774aacd1",
+"date": "2026-11-30"
 },
 "/de/visual-timer/": {
 "hash": "9a2f0b407b19",
 "date": "2026-11-09"
 },
 "/en/": {
-"hash": "e303bc1d1ae8",
-"date": "2026-11-09"
+"hash": "66854fbb9d83",
+"date": "2026-11-30"
 },
 "/en/about/": {
 "hash": "21e1d38b65c2",
 "date": "2026-11-09"
 },
 "/en/age-calculator/": {
-"hash": "72889bece0eb",
-"date": "2026-11-09"
+"hash": "f16789035d87",
+"date": "2026-11-30"
 },
 "/en/contact/": {
 "hash": "c4ecb332ba5e",
 "date": "2026-11-09"
 },
 "/en/dday-calculator/": {
-"hash": "6aa33a62d47f",
-"date": "2026-11-09"
+"hash": "33c956cfe2a5",
+"date": "2026-11-30"
 },
 "/en/exam-countdown/": {
-"hash": "043f9a5784b2",
-"date": "2026-11-09"
+"hash": "811534613796",
+"date": "2026-11-30"
 },
 "/en/exam-timer/": {
-"hash": "1e60d4a2e1f8",
-"date": "2026-11-09"
+"hash": "58df81add2f7",
+"date": "2026-11-30"
+},
+"/en/guides/": {
+"hash": "0c8ec7b342f3",
+"date": "2026-11-30"
+},
+"/en/guides/pomodoro-technique/": {
+"hash": "6b3bf11f185b",
+"date": "2026-11-30"
+},
+"/en/guides/track-study-hours/": {
+"hash": "bf694e67d797",
+"date": "2026-11-30"
 },
 "/en/pomodoro-timer/": {
-"hash": "70e9c13c29e9",
-"date": "2026-11-09"
+"hash": "d52f6c61cc66",
+"date": "2026-11-30"
 },
 "/en/privacy/": {
 "hash": "640bac13963e",
 "date": "2026-11-09"
 },
 "/en/study-stopwatch/": {
-"hash": "311a65cc0f5d",
-"date": "2026-11-09"
+"hash": "5cc4b4acb6d1",
+"date": "2026-11-30"
 },
 "/en/visual-timer/": {
-"hash": "510895015cab",
-"date": "2026-11-09"
+"hash": "d7c49d2992eb",
+"date": "2026-11-30"
 },
 "/es/": {
 "hash": "ea765409ac6b",
@@ -128,8 +140,8 @@
 "date": "2026-11-09"
 },
 "/es/study-stopwatch/": {
-"hash": "ad9a550b2473",
-"date": "2026-11-09"
+"hash": "206bc1ad3349",
+"date": "2026-11-30"
 },
 "/es/visual-timer/": {
 "hash": "e2ad5c9a2d9d",
@@ -232,8 +244,8 @@
 "date": "2026-11-09"
 },
 "/ja/study-stopwatch/": {
-"hash": "883a7f7791c9",
-"date": "2026-11-09"
+"hash": "e6908525e9c4",
+"date": "2026-11-30"
 },
 "/ja/visual-timer/": {
 "hash": "d7d3cc61cd0c",
@@ -464,8 +476,8 @@
 "date": "2026-11-09"
 },
 "/ko/study-stopwatch/": {
-"hash": "5389757f2428",
-"date": "2026-11-09"
+"hash": "241ebfee5509",
+"date": "2026-11-30"
 },
 "/ko/unemployment-calculator/": {
 "hash": "ac8afba00a99",
