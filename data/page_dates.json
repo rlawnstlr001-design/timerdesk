@@ -280,52 +280,52 @@
 "date": "2026-12-01"
 },
 "/ko/": {
-"hash": "482bff234cfe",
-"date": "2026-11-09"
+"hash": "02e0e79a0593",
+"date": "2026-12-01"
 },
 "/ko/about/": {
 "hash": "ac1ab8987614",
 "date": "2026-11-09"
 },
 "/ko/age-calculator/": {
-"hash": "08e40b22cb13",
-"date": "2026-11-09"
+"hash": "8dc81ae95601",
+"date": "2026-12-01"
 },
 "/ko/contact/": {
 "hash": "6be788851272",
 "date": "2026-11-09"
 },
 "/ko/dday-calculator/": {
-"hash": "b6270b80e81b",
-"date": "2026-11-09"
+"hash": "65c33e0504cb",
+"date": "2026-12-01"
 },
 "/ko/exam-countdown/": {
-"hash": "115a28a0f068",
-"date": "2026-11-19"
+"hash": "c3bb4cf974cb",
+"date": "2026-12-01"
 },
 "/ko/exam-countdown/jeongsi/": {
-"hash": "3ddb64cbd049",
-"date": "2026-11-09"
+"hash": "2aa3b1ff0bca",
+"date": "2026-12-01"
 },
 "/ko/exam-countdown/score/": {
-"hash": "1fe28a47e5fe",
-"date": "2026-11-09"
+"hash": "b365a22f4fac",
+"date": "2026-12-01"
 },
 "/ko/exam-timer/": {
-"hash": "efac3c7da9d6",
-"date": "2026-11-19"
+"hash": "8435767deef4",
+"date": "2026-12-01"
 },
 "/ko/guides/": {
-"hash": "d76329ef8dcf",
-"date": "2026-11-09"
+"hash": "5c2ed0a6e4a4",
+"date": "2026-12-01"
 },
 "/ko/guides/holiday-pay-guide/": {
 "hash": "30d6b458605b",
 "date": "2026-11-09"
 },
 "/ko/guides/pomodoro-technique/": {
-"hash": "24535f41a73d",
-"date": "2026-11-09"
+"hash": "80cf1032c6af",
+"date": "2026-12-01"
 },
 "/ko/guides/server-time-guide/": {
 "hash": "c8254b7cd10e",
@@ -340,8 +340,12 @@
 "date": "2026-11-09"
 },
 "/ko/guides/suneung-practice/": {
-"hash": "f7d92040e89c",
-"date": "2026-11-09"
+"hash": "03c32d29c991",
+"date": "2026-12-01"
+},
+"/ko/guides/sungong-time-log/": {
+"hash": "65eaf47af991",
+"date": "2026-12-01"
 },
 "/ko/guides/ticket-sites-server-time/": {
 "hash": "6667726ba786",
@@ -356,163 +360,163 @@
 "date": "2026-11-09"
 },
 "/ko/holiday-pay-calculator/": {
-"hash": "1dcdba2184de",
-"date": "2026-11-09"
+"hash": "a824f5ebe8ca",
+"date": "2026-12-01"
 },
 "/ko/pomodoro-timer/": {
-"hash": "8b6486b55e56",
-"date": "2026-11-09"
+"hash": "181194e83bb6",
+"date": "2026-12-01"
 },
 "/ko/privacy/": {
 "hash": "a797db95f8cb",
 "date": "2026-11-09"
 },
 "/ko/salary-calculator/": {
-"hash": "a288cac50c0e",
-"date": "2026-11-09"
+"hash": "cef2a28c6067",
+"date": "2026-12-01"
 },
 "/ko/server-time/": {
-"hash": "62275a3ae0ef",
-"date": "2026-11-09"
+"hash": "4a8321a179b6",
+"date": "2026-12-01"
 },
 "/ko/server-time/ajou/": {
-"hash": "c7e3fd83ca0e",
-"date": "2026-11-09"
+"hash": "d8f23fdbb122",
+"date": "2026-12-01"
 },
 "/ko/server-time/cau/": {
-"hash": "6a79d8a53afa",
-"date": "2026-11-09"
+"hash": "03fd82559eec",
+"date": "2026-12-01"
 },
 "/ko/server-time/cnu/": {
-"hash": "c6b554c2b722",
-"date": "2026-11-09"
+"hash": "b915a74250d2",
+"date": "2026-12-01"
 },
 "/ko/server-time/coupang/": {
-"hash": "469731ef214d",
-"date": "2026-11-09"
+"hash": "92389d0e2488",
+"date": "2026-12-01"
 },
 "/ko/server-time/dankook/": {
-"hash": "48ad74186e7e",
-"date": "2026-11-09"
+"hash": "7aa32cfe5e6e",
+"date": "2026-12-01"
 },
 "/ko/server-time/ewha/": {
-"hash": "035bb5aa1bec",
-"date": "2026-11-09"
+"hash": "d2c8b20910e1",
+"date": "2026-12-01"
 },
 "/ko/server-time/gachon/": {
-"hash": "f132b58dc4e3",
-"date": "2026-11-09"
+"hash": "af47f74e7b51",
+"date": "2026-12-01"
 },
 "/ko/server-time/hanyang/": {
-"hash": "8f2976cb7dfe",
-"date": "2026-11-09"
+"hash": "34d5fecbbf50",
+"date": "2026-12-01"
 },
 "/ko/server-time/inha/": {
-"hash": "41302a1ee2c8",
-"date": "2026-11-09"
+"hash": "f7ecc288988e",
+"date": "2026-12-01"
 },
 "/ko/server-time/interpark/": {
-"hash": "6bd6f7a8c6c2",
-"date": "2026-11-09"
+"hash": "8884e79d1e02",
+"date": "2026-12-01"
 },
 "/ko/server-time/inu/": {
-"hash": "77a38455471d",
-"date": "2026-11-09"
+"hash": "1bd56f6bfc0f",
+"date": "2026-12-01"
 },
 "/ko/server-time/jnu/": {
-"hash": "3bfe56c34cca",
-"date": "2026-11-09"
+"hash": "ae774fa47385",
+"date": "2026-12-01"
 },
 "/ko/server-time/khu/": {
-"hash": "6e0a36d26615",
-"date": "2026-11-09"
+"hash": "d2af106d83c5",
+"date": "2026-12-01"
 },
 "/ko/server-time/knu/": {
-"hash": "4188858d801f",
-"date": "2026-11-09"
+"hash": "a6ec287aeb6e",
+"date": "2026-12-01"
 },
 "/ko/server-time/konkuk/": {
-"hash": "aad8842232f9",
-"date": "2026-11-09"
+"hash": "0f0136b911fc",
+"date": "2026-12-01"
 },
 "/ko/server-time/kookmin/": {
-"hash": "9ec38953aa26",
-"date": "2026-11-09"
+"hash": "bb489d20b99d",
+"date": "2026-12-01"
 },
 "/ko/server-time/korail/": {
-"hash": "2266c1e6089d",
-"date": "2026-11-09"
+"hash": "d9718a367d57",
+"date": "2026-12-01"
 },
 "/ko/server-time/korea-univ/": {
-"hash": "0875ab111d69",
-"date": "2026-11-09"
+"hash": "74751a43824e",
+"date": "2026-12-01"
 },
 "/ko/server-time/kw/": {
-"hash": "bcf524532127",
-"date": "2026-11-09"
+"hash": "c9064f981657",
+"date": "2026-12-01"
 },
 "/ko/server-time/melon/": {
-"hash": "9be8c65f0796",
-"date": "2026-11-09"
+"hash": "18dff96cf6b5",
+"date": "2026-12-01"
 },
 "/ko/server-time/naver/": {
-"hash": "ce5ba2eaeddd",
-"date": "2026-11-09"
+"hash": "10aaabfbd41e",
+"date": "2026-12-01"
 },
 "/ko/server-time/pusan/": {
-"hash": "7a49bf46d416",
-"date": "2026-11-09"
+"hash": "d10e55e09fa3",
+"date": "2026-12-01"
 },
 "/ko/server-time/skku/": {
-"hash": "ab7de8d3c23b",
-"date": "2026-11-09"
+"hash": "673ecaa9558f",
+"date": "2026-12-01"
 },
 "/ko/server-time/snu/": {
-"hash": "8077deeea35d",
-"date": "2026-11-09"
+"hash": "eb1a883a48d8",
+"date": "2026-12-01"
 },
 "/ko/server-time/sookmyung/": {
-"hash": "5114b84ccb13",
-"date": "2026-11-09"
+"hash": "ec2284b8c5b7",
+"date": "2026-12-01"
 },
 "/ko/server-time/srt/": {
-"hash": "64c6862bdde7",
-"date": "2026-11-09"
+"hash": "b113615b94e3",
+"date": "2026-12-01"
 },
 "/ko/server-time/sugang/": {
-"hash": "8048cc91004f",
-"date": "2026-11-09"
+"hash": "935d8d2411af",
+"date": "2026-12-01"
 },
 "/ko/server-time/ticketlink/": {
-"hash": "09e9e29b0672",
-"date": "2026-11-09"
+"hash": "339851dca131",
+"date": "2026-12-01"
 },
 "/ko/server-time/uos/": {
-"hash": "275fe8a1f73b",
-"date": "2026-11-09"
+"hash": "64991815f756",
+"date": "2026-12-01"
 },
 "/ko/server-time/yes24/": {
-"hash": "a142cf88cbbb",
-"date": "2026-11-09"
+"hash": "ddd573488277",
+"date": "2026-12-01"
 },
 "/ko/server-time/yonsei/": {
-"hash": "002ec9bd472d",
-"date": "2026-11-09"
+"hash": "7292366bde12",
+"date": "2026-12-01"
 },
 "/ko/severance-calculator/": {
-"hash": "fa372203fc62",
-"date": "2026-11-09"
+"hash": "67a5be89132e",
+"date": "2026-12-01"
 },
 "/ko/study-stopwatch/": {
-"hash": "241ebfee5509",
-"date": "2026-11-30"
+"hash": "3aae3565068a",
+"date": "2026-12-01"
 },
 "/ko/unemployment-calculator/": {
-"hash": "ac8afba00a99",
-"date": "2026-11-09"
+"hash": "9e353214767d",
+"date": "2026-12-01"
 },
 "/ko/visual-timer/": {
-"hash": "3a58e2e1cc05",
-"date": "2026-11-09"
+"hash": "f769320164b8",
+"date": "2026-12-01"
 }
 }
