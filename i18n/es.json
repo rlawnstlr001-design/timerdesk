@@ -381,11 +381,11 @@
       "nav": "Cronómetro de estudio",
       "icon": "⏱️",
       "group": "timer",
-      "title": "Cronómetro para estudiar – Contador de tiempo de estudio por asignatura (gratis)",
-      "description": "Cronómetro y contador de tiempo para estudiar, gratis y online. Toca una asignatura para medir, cambia con un toque y ve el total del día, el tiempo por asignatura y un gráfico de 7 días. Incluye modo Pomodoro (25/5 o 50/10).",
-      "h1": "Cronómetro de estudio",
-      "lead": "Toca una asignatura para empezar a contar y toca otra para cambiar. Tu tiempo de estudio de hoy y de cada asignatura se suma automáticamente. Si quieres, activa el <strong>modo Pomodoro</strong> para estudiar con 25 minutos de concentración y 5 de descanso.",
-      "card": "Mide cada asignatura con un toque, con modo Pomodoro y totales diarios y semanales",
+      "title": "Cronómetro para estudiar – Contador y registro de horas de estudio por asignatura (gratis)",
+      "description": "Cronómetro y contador de tiempo para estudiar, gratis y sin registro. Mide cada asignatura con un toque y lleva el registro de tus horas de estudio: total del día, gráfico de 7 días, horas del mes, racha y mapa de 12 semanas. Exporta a CSV. Modo Pomodoro incluido.",
+      "h1": "Cronómetro para estudiar y registro de horas de estudio",
+      "lead": "Toca una asignatura para empezar a contar y toca otra para cambiar. Tus horas de estudio se suman por asignatura y por día, con gráfico semanal, mapa de las últimas 12 semanas y tu racha de días seguidos. Activa el <strong>modo Pomodoro</strong> para estudiar en bloques de 25/5. Sin cuenta y sin instalar nada.",
+      "card": "Registra tus horas de estudio por asignatura, con racha, mapa de 12 semanas y modo Pomodoro",
       "ui": {
         "totalToday": "Estudiado hoy",
         "pickSubject": "Toca una asignatura para empezar",
@@ -439,6 +439,14 @@
           "html": "<p>No es lo mismo estar sentado delante de los apuntes que estudiar concentrado. Medir solo los minutos de trabajo real, asignatura por asignatura, muestra cuánto has estudiado de verdad hoy y en qué se te va el tiempo. Casi siempre aparece una asignatura que recibe mucho menos tiempo del que creías.</p>"
         },
         {
+          "h2": "Qué registra este contador de horas de estudio",
+          "html": "<ul><li><strong>Hoy</strong>: tiempo total y tiempo por asignatura, en directo.</li><li><strong>Últimos 7 días</strong>: gráfico de barras con el total semanal y la asignatura que más tiempo se llevó.</li><li><strong>Este mes</strong>: horas registradas desde el día 1.</li><li><strong>Racha</strong>: cuántos días seguidos has estudiado al menos un minuto.</li><li><strong>Mapa de 12 semanas</strong>: un cuadro por día, más oscuro cuanto más estudiaste, para ver de un vistazo los días que fallas.</li><li><strong>Exportar a CSV</strong>: fecha, asignatura y minutos de cada día, listo para Excel o Google Sheets.</li></ul>"
+        },
+        {
+          "h2": "¿Cronómetro, temporizador o Pomodoro para estudiar?",
+          "html": "<div class='table-scroll'><table><thead><tr><th>Herramienta</th><th>Cómo cuenta</th><th>Cuándo conviene</th></tr></thead><tbody><tr><td>Cronómetro de estudio (esta página)</td><td>Cuenta hacia arriba desde cero, por asignatura</td><td>No sabes cuánto te llevará una tarea y quieres totales honestos</td></tr><tr><td>Temporizador</td><td>Cuenta hacia atrás desde una duración fija</td><td>Quieres un final marcado, como un simulacro de examen de 45 minutos</td></tr><tr><td>Pomodoro</td><td>Repite bloques de concentración y descanso (p. ej. 25/5)</td><td>Lo difícil es empezar y necesitas un ritmo</td></tr></tbody></table></div><p>No hace falta elegir: activa aquí el modo Pomodoro y los bloques de concentración se siguen sumando a cada asignatura. Para una cuenta atrás sencilla, usa el <a href='/es/pomodoro-timer/'>temporizador Pomodoro</a> o el <a href='/es/exam-timer/'>temporizador de examen</a>.</p>"
+        },
+        {
           "h2": "Cómo se usa",
           "html": "<ol><li>Toca una <strong>tarjeta de asignatura</strong> para empezar a medirla.</li><li>Toca otra tarjeta para cambiar. La anterior se detiene sola.</li><li>Usa el botón grande (o la barra espaciadora) para pausar en los descansos; púlsalo otra vez para reanudar la última asignatura.</li><li>Añade asignaturas con el cuadro de abajo y quítalas con la ×.</li></ol><p>Si recargas o cierras la pestaña mientras cuenta, sigue sumando. Si se quedó en marcha más de 6 horas, te preguntará si quieres conservar ese tiempo.</p>"
         },
@@ -471,6 +479,10 @@
         {
           "q": "¿Cómo se cuenta la racha y puedo exportar mis horas de estudio?",
           "a": "Cada día con al menos un minuto registrado suma a la racha. Si hoy aún no has empezado, la racha de ayer se mantiene hasta que estudies. El mapa muestra las últimas 12 semanas, un cuadro por día, más oscuro cuanto más estudiaste. 'Descargar CSV' guarda un archivo con fecha, asignatura y minutos que se abre en Excel o Google Sheets. El navegador conserva los últimos 120 días, así que descárgalo de vez en cuando si quieres un registro más largo."
+        },
+        {
+          "q": "¿Necesito crear una cuenta?",
+          "a": "No. No hay registro ni app que instalar. Funciona en cualquier navegador actual, en el ordenador o en el móvil, y puedes añadirlo a la pantalla de inicio."
         }
       ]
     },

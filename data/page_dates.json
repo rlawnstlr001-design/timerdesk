@@ -104,48 +104,60 @@
 "date": "2026-11-30"
 },
 "/es/": {
-"hash": "ea765409ac6b",
-"date": "2026-11-09"
+"hash": "c7a4098476e4",
+"date": "2026-12-01"
 },
 "/es/about/": {
 "hash": "1970e8bb8062",
 "date": "2026-11-09"
 },
 "/es/age-calculator/": {
-"hash": "e1179bcda926",
-"date": "2026-11-09"
+"hash": "161b89bc29fa",
+"date": "2026-12-01"
 },
 "/es/contact/": {
 "hash": "44d368c5556c",
 "date": "2026-11-09"
 },
 "/es/dday-calculator/": {
-"hash": "9bfcca712994",
-"date": "2026-11-09"
+"hash": "255d3cdce1b9",
+"date": "2026-12-01"
 },
 "/es/exam-countdown/": {
-"hash": "7e14d391dbf7",
-"date": "2026-11-09"
+"hash": "f0f921e67f11",
+"date": "2026-12-01"
 },
 "/es/exam-timer/": {
-"hash": "cc1e32ad5b3b",
-"date": "2026-11-09"
+"hash": "9c12cae73f21",
+"date": "2026-12-01"
+},
+"/es/guides/": {
+"hash": "32ff92ec55ad",
+"date": "2026-12-01"
+},
+"/es/guides/registro-horas-estudio/": {
+"hash": "08372dce405d",
+"date": "2026-12-01"
+},
+"/es/guides/tecnica-pomodoro/": {
+"hash": "b8aeb37a07ef",
+"date": "2026-12-01"
 },
 "/es/pomodoro-timer/": {
-"hash": "d016902a4201",
-"date": "2026-11-09"
+"hash": "bb7c6eaa7f5e",
+"date": "2026-12-01"
 },
 "/es/privacy/": {
 "hash": "440edd95c7f4",
 "date": "2026-11-09"
 },
 "/es/study-stopwatch/": {
-"hash": "206bc1ad3349",
-"date": "2026-11-30"
+"hash": "e45fcaf1cb81",
+"date": "2026-12-01"
 },
 "/es/visual-timer/": {
-"hash": "e2ad5c9a2d9d",
-"date": "2026-11-09"
+"hash": "9fa7c0e1e1e8",
+"date": "2026-12-01"
 },
 "/ja/": {
 "hash": "2136a0103549",
