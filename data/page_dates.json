@@ -4,48 +4,60 @@
 "date": "2026-11-30"
 },
 "/de/": {
-"hash": "8180e0d75bff",
-"date": "2026-11-09"
+"hash": "6aaa81297c77",
+"date": "2026-12-01"
 },
 "/de/about/": {
 "hash": "bb9c50c0a2b5",
 "date": "2026-11-09"
 },
 "/de/age-calculator/": {
-"hash": "d21f9d823308",
-"date": "2026-11-09"
+"hash": "d57572bad5ee",
+"date": "2026-12-01"
 },
 "/de/contact/": {
 "hash": "2ba6d0439f3b",
 "date": "2026-11-09"
 },
 "/de/dday-calculator/": {
-"hash": "737b1a731d83",
-"date": "2026-11-09"
+"hash": "898413d48024",
+"date": "2026-12-01"
 },
 "/de/exam-countdown/": {
-"hash": "be8691486fc5",
-"date": "2026-11-09"
+"hash": "92e109b04580",
+"date": "2026-12-01"
 },
 "/de/exam-timer/": {
-"hash": "e951e9e4ff71",
-"date": "2026-11-09"
+"hash": "1c2c7ba8166c",
+"date": "2026-12-01"
+},
+"/de/guides/": {
+"hash": "4a6656bf27ad",
+"date": "2026-12-01"
+},
+"/de/guides/lernzeit-tracken/": {
+"hash": "48bd4da59c80",
+"date": "2026-12-01"
+},
+"/de/guides/pomodoro-technik/": {
+"hash": "b75cd4d31a8c",
+"date": "2026-12-01"
 },
 "/de/pomodoro-timer/": {
-"hash": "16ab8dee284a",
-"date": "2026-11-09"
+"hash": "eaf60569b89b",
+"date": "2026-12-01"
 },
 "/de/privacy/": {
 "hash": "81fa768fe95a",
 "date": "2026-11-09"
 },
 "/de/study-stopwatch/": {
-"hash": "5f97774aacd1",
-"date": "2026-11-30"
+"hash": "f581ea4e380f",
+"date": "2026-12-01"
 },
 "/de/visual-timer/": {
-"hash": "9a2f0b407b19",
-"date": "2026-11-09"
+"hash": "8ae69e90ab17",
+"date": "2026-12-01"
 },
 "/en/": {
 "hash": "66854fbb9d83",
@@ -160,108 +172,112 @@
 "date": "2026-12-01"
 },
 "/ja/": {
-"hash": "2136a0103549",
-"date": "2026-11-09"
+"hash": "156672e5e927",
+"date": "2026-12-01"
 },
 "/ja/about/": {
 "hash": "0b405bece1b0",
 "date": "2026-11-09"
 },
 "/ja/age-calculator/": {
-"hash": "c3943b4e5a20",
-"date": "2026-11-23"
+"hash": "2c03687c428c",
+"date": "2026-12-01"
 },
 "/ja/contact/": {
 "hash": "52f2450dd792",
 "date": "2026-11-09"
 },
 "/ja/dday-calculator/": {
-"hash": "34d41b5ab437",
-"date": "2026-11-23"
+"hash": "6b90c3baaa72",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/": {
-"hash": "354ee2c216bf",
-"date": "2026-11-27"
+"hash": "b290bd08d164",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/aichi-kouritsu/": {
-"hash": "f1c0b7370bb1",
-"date": "2026-11-27"
+"hash": "8a4218335231",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/boki/": {
-"hash": "5d3114dec64a",
-"date": "2026-11-27"
+"hash": "edbeb46e1c2b",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/chiba-kouritsu/": {
-"hash": "d2086d7fd9c2",
-"date": "2026-11-27"
+"hash": "30bfb3b61384",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/chugaku-juken/": {
-"hash": "213f6c59cd23",
-"date": "2026-11-27"
+"hash": "88f1fdf538c6",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/eiken/": {
-"hash": "a3444f9171e5",
-"date": "2026-11-27"
+"hash": "115dba459f56",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/kanagawa-kouritsu/": {
-"hash": "8568350ec520",
-"date": "2026-11-27"
+"hash": "9e35746c5837",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/kokkouritsu/": {
-"hash": "b8399b35cef9",
-"date": "2026-11-27"
+"hash": "c1dbac7f717f",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/osaka-kouritsu/": {
-"hash": "18f1a52a69b9",
-"date": "2026-11-27"
+"hash": "92195492b40a",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/saitama-kouritsu/": {
-"hash": "a91962fa01cb",
-"date": "2026-11-27"
+"hash": "d93306706fa6",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/takken/": {
-"hash": "18392828d039",
-"date": "2026-11-27"
+"hash": "f20210f027dc",
+"date": "2026-12-01"
 },
 "/ja/exam-countdown/toritsu/": {
-"hash": "4b395cc6f17c",
-"date": "2026-11-27"
+"hash": "53a63f163556",
+"date": "2026-12-01"
 },
 "/ja/exam-timer/": {
-"hash": "9749c73da9df",
-"date": "2026-11-09"
+"hash": "dba80186d787",
+"date": "2026-12-01"
 },
 "/ja/guides/": {
-"hash": "a2be1ff05395",
-"date": "2026-11-09"
+"hash": "505606f0ca1f",
+"date": "2026-12-01"
 },
 "/ja/guides/exam-countdown-planning/": {
-"hash": "d533614c189e",
-"date": "2026-11-16"
+"hash": "20ee25dbd75d",
+"date": "2026-12-01"
 },
 "/ja/guides/kyotsu-2027-schedule/": {
-"hash": "3b8464fae8db",
-"date": "2026-11-09"
+"hash": "f2145578a20a",
+"date": "2026-12-01"
 },
 "/ja/guides/pomodoro-technique/": {
-"hash": "804361ee7a62",
-"date": "2026-11-09"
+"hash": "6acc139e6215",
+"date": "2026-12-01"
+},
+"/ja/guides/track-study-time/": {
+"hash": "5f05e3b2b981",
+"date": "2026-12-01"
 },
 "/ja/pomodoro-timer/": {
-"hash": "f1737eee8baa",
-"date": "2026-11-09"
+"hash": "db3b09555d48",
+"date": "2026-12-01"
 },
 "/ja/privacy/": {
 "hash": "709e165bc8f0",
 "date": "2026-11-09"
 },
 "/ja/study-stopwatch/": {
-"hash": "e6908525e9c4",
-"date": "2026-11-30"
+"hash": "dbd16bf111a6",
+"date": "2026-12-01"
 },
 "/ja/visual-timer/": {
-"hash": "d7d3cc61cd0c",
-"date": "2026-11-09"
+"hash": "e013f56a9365",
+"date": "2026-12-01"
 },
 "/ko/": {
 "hash": "482bff234cfe",

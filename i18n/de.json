@@ -381,11 +381,11 @@
       "nav": "Lern-Stoppuhr",
       "icon": "⏱️",
       "group": "timer",
-      "title": "Lern-Stoppuhr – Lernzeit pro Fach erfassen (kostenlos)",
-      "description": "Kostenlose Online-Lern-Stoppuhr: Fach antippen, und die Zeit läuft; mit einem Tipp das Fach wechseln. Zeigt die Lernzeit heute, pro Fach und als 7-Tage-Diagramm, mit optionalem Pomodoro-Modus (25/5 oder 50/10).",
-      "h1": "Lern-Stoppuhr",
-      "lead": "Tipp auf ein Fach, um die Uhr zu starten, und auf ein anderes, um zu wechseln. Deine Lernzeit für heute und für jedes Fach summiert sich automatisch. Mit dem <strong>Pomodoro-Modus</strong> lernst du auf Wunsch im Rhythmus 25 Minuten Fokus, 5 Minuten Pause.",
-      "card": "Lernzeit pro Fach mit einem Tipp, mit Pomodoro-Modus und Tages-/Wochensumme",
+      "title": "Lernzeit tracken pro Fach – Lern-Stoppuhr mit Pomodoro & Lernstatistik (kostenlos, ohne Anmeldung)",
+      "description": "Lernzeit kostenlos im Browser tracken: Fach antippen, und die Lern-Stoppuhr läuft. Du siehst die Lernzeit heute, pro Fach, als 7-Tage-Diagramm, diesen Monat, deine Lernserie und eine 12-Wochen-Übersicht. CSV-Export, optionaler Pomodoro-Modus, ohne Anmeldung.",
+      "h1": "Lern-Stoppuhr: Lernzeit pro Fach tracken",
+      "lead": "Tipp auf ein Fach, um die Uhr zu starten, und auf ein anderes, um zu wechseln. Deine Lernzeit summiert sich pro Fach und pro Tag, mit Wochendiagramm, 12-Wochen-Übersicht und deiner Lernserie. Mit dem <strong>Pomodoro-Modus</strong> lernst du im Rhythmus 25/5. Kein Konto, keine Installation.",
+      "card": "Lernzeit pro Fach tracken, mit Lernserie, 12-Wochen-Übersicht und Pomodoro-Modus",
       "ui": {
         "totalToday": "Heute gelernt",
         "pickSubject": "Tipp auf ein Fach, um zu starten",
@@ -439,6 +439,14 @@
           "html": "<p>Am Schreibtisch sitzen ist nicht dasselbe wie konzentriert lernen. Wer nur die Minuten echter Arbeit misst, Fach für Fach, sieht, wie viel heute wirklich gelernt wurde und wohin die Zeit geht. Meist zeigt sich ein Fach, das deutlich weniger Zeit bekommt als gedacht.</p>"
         },
         {
+          "h2": "Was dieser Lernzeit-Tracker erfasst",
+          "html": "<ul><li><strong>Heute</strong>: gesamte Lernzeit und Zeit pro Fach, live.</li><li><strong>Letzte 7 Tage</strong>: Balkendiagramm mit Wochensumme und dem Fach mit der meisten Zeit.</li><li><strong>Diesen Monat</strong>: Stunden seit dem 1.</li><li><strong>Lernserie</strong>: wie viele Tage am Stück du mindestens eine Minute gelernt hast.</li><li><strong>12-Wochen-Übersicht</strong>: ein Feld pro Tag, je dunkler, desto länger gelernt – Lücken fallen sofort auf.</li><li><strong>CSV-Export</strong>: Datum, Fach und Minuten für jeden Tag, bereit für Excel oder Google Sheets.</li></ul>"
+        },
+        {
+          "h2": "Lern-Stoppuhr, Lerntimer oder Pomodoro?",
+          "html": "<div class='table-scroll'><table><thead><tr><th>Werkzeug</th><th>Wie es zählt</th><th>Passt, wenn …</th></tr></thead><tbody><tr><td>Lern-Stoppuhr (diese Seite)</td><td>Zählt von null aufwärts, pro Fach</td><td>du nicht weißt, wie lange etwas dauert, und ehrliche Summen willst</td></tr><tr><td>Lerntimer</td><td>Zählt von einer festen Dauer rückwärts</td><td>du ein festes Ende willst, z. B. eine 45-minütige Probeklausur</td></tr><tr><td>Pomodoro</td><td>Wiederholt Fokus- und Pausenblöcke (z. B. 25/5)</td><td>das Anfangen das Schwierigste ist und du einen Rhythmus brauchst</td></tr></tbody></table></div><p>Du musst dich nicht entscheiden: Schalte hier den Pomodoro-Modus ein, und die Fokusblöcke zählen trotzdem für jedes Fach. Für einen einfachen Countdown nimm den <a href='/de/pomodoro-timer/'>Pomodoro-Timer</a> oder den <a href='/de/exam-timer/'>Prüfungstimer</a>.</p>"
+        },
+        {
           "h2": "So geht's",
           "html": "<ol><li>Tipp auf eine <strong>Fachkarte</strong>, um die Zeit zu starten.</li><li>Tipp auf eine andere Karte, um zu wechseln. Das vorige Fach stoppt automatisch.</li><li>Mit dem großen Knopf (oder der Leertaste) pausierst du in Pausen; erneut drücken setzt das letzte Fach fort.</li><li>Fächer fügst du unten im Eingabefeld hinzu und entfernst sie mit dem ×.</li></ol><p>Lädst du die Seite neu oder schließt den Tab, während die Uhr läuft, zählt sie weiter. Lief sie länger als 6 Stunden, wirst du gefragt, ob die Zeit behalten werden soll.</p>"
         },
@@ -471,6 +479,10 @@
         {
           "q": "Wie wird die Lernserie gezählt, und kann ich meine Lernzeit exportieren?",
           "a": "Jeder Tag mit mindestens einer erfassten Minute zählt zur Serie. Hast du heute noch nicht angefangen, bleibt die Serie bis gestern erhalten, bis du lernst. Die Übersicht zeigt die letzten 12 Wochen, ein Feld pro Tag – je dunkler, desto länger gelernt. 'CSV exportieren' speichert eine Datei mit Datum, Fach und Minuten, die sich in Excel oder Google Sheets öffnen lässt. Der Browser behält die letzten 120 Tage; exportiere also ab und zu, wenn du einen längeren Verlauf möchtest."
+        },
+        {
+          "q": "Brauche ich ein Konto?",
+          "a": "Nein. Keine Anmeldung, keine App. Die Lern-Stoppuhr läuft in jedem aktuellen Browser auf Computer oder Handy, und du kannst sie zum Startbildschirm hinzufügen."
         }
       ]
     },
