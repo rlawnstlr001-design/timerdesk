@@ -37,7 +37,6 @@ NOINDEX = []  # 검색 제외(noindex) 페이지 — 사이트맵에서 빼고 p
 PAGE_DATES_F = ROOT / "data" / "page_dates.json"
 PAGE_DATES = json.loads(PAGE_DATES_F.read_text("utf-8")) if PAGE_DATES_F.exists() else {}
 IS_CI = bool(os.environ.get("CI"))
-KST = datetime.timezone(datetime.timedelta(hours=9))  # 카운트다운 '오늘 기준 남은 날수'는 한국·일본 날짜(UTC+9)로 센다
 
 
 def esc(s):
@@ -219,8 +218,9 @@ def today_count(t, targets):
     T = t.get("today")
     if not T or not targets:
         return None
-    now = datetime.datetime.now(KST).date()
-    today = T["fmt"].format(m=now.month, d=now.day, w=T["wd"][now.weekday()])
+    # 날짜는 그 시험 나라 기준: today.utc(시차, 기본 9 = 한국·일본). 스페인·독일은 1 — 예약 빌드 23:05 UTC가 그쪽 0:05
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=T.get("utc", 9)))).date()
+    today = T["fmt"].format(m=now.month, d=now.day, w=T["wd"][now.weekday()], mn=T.get("months", [""] * 12)[now.month - 1])
     items, dayof, first = [], [], None
     for x in targets:
         if not x.get("date"):
@@ -232,7 +232,7 @@ def today_count(t, targets):
         if n == 0:
             dayof.append(T["dayof"].format(today=today, name=x["name"]))
         else:
-            items.append(T["item"].format(name=x["name"], n=n))
+            items.append(T.get("item1" if n == 1 else "item", T["item"]).format(name=x["name"], n=n))  # item1 = 단수(1 día·1 Tag)
     if not first:
         return None
     line = " ".join(dayof + ([T["prefix"].format(today=today) + T["sep"].join(items) + T["suffix"]] if items else []))

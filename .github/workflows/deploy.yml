@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "5 15 * * *"  # 매일 00:05 KST — 카운트다운 페이지의 '오늘 기준 남은 날수'를 새로 박는다 (build.py today_count)
+    - cron: "5 23 * * *"  # 매일 00:05 CET(여름 01:05) — 스페인·독일 카운트다운(today.utc 1)
 
 permissions:
   contents: read

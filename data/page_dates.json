@@ -24,8 +24,28 @@
 "date": "2026-12-01"
 },
 "/de/exam-countdown/": {
-"hash": "92e109b04580",
-"date": "2026-12-01"
+"hash": "f1f27fcd2d1c",
+"date": "2026-12-02"
+},
+"/de/exam-countdown/abitur-baden-wuerttemberg/": {
+"hash": "f2cd41087545",
+"date": "2026-12-02"
+},
+"/de/exam-countdown/abitur-bayern/": {
+"hash": "b6ad1aeeebdf",
+"date": "2026-12-02"
+},
+"/de/exam-countdown/abitur-hessen/": {
+"hash": "3b52c5d15150",
+"date": "2026-12-02"
+},
+"/de/exam-countdown/abitur-niedersachsen/": {
+"hash": "a1f6249404b5",
+"date": "2026-12-02"
+},
+"/de/exam-countdown/abitur-nrw/": {
+"hash": "fcb7fac293b9",
+"date": "2026-12-02"
 },
 "/de/exam-timer/": {
 "hash": "1c2c7ba8166c",
@@ -136,8 +156,32 @@
 "date": "2026-12-01"
 },
 "/es/exam-countdown/": {
-"hash": "f0f921e67f11",
-"date": "2026-12-01"
+"hash": "fb0cf42442de",
+"date": "2026-12-02"
+},
+"/es/exam-countdown/pau-andalucia/": {
+"hash": "289ee5a8ed8a",
+"date": "2026-12-02"
+},
+"/es/exam-countdown/pau-aragon/": {
+"hash": "7c061d5445ee",
+"date": "2026-12-02"
+},
+"/es/exam-countdown/pau-castilla-y-leon/": {
+"hash": "12c4012fac35",
+"date": "2026-12-02"
+},
+"/es/exam-countdown/pau-cataluna/": {
+"hash": "875864e2e739",
+"date": "2026-12-02"
+},
+"/es/exam-countdown/pau-comunitat-valenciana/": {
+"hash": "423ad68359fc",
+"date": "2026-12-02"
+},
+"/es/exam-countdown/pau-murcia/": {
+"hash": "799d916eea70",
+"date": "2026-12-02"
 },
 "/es/exam-timer/": {
 "hash": "9c12cae73f21",
@@ -192,51 +236,75 @@
 "date": "2026-12-01"
 },
 "/ja/exam-countdown/": {
-"hash": "4409dff86188",
+"hash": "64569d5833dd",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/aichi-kouritsu/": {
-"hash": "6f0efb1793f5",
+"hash": "56769580039a",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/boki/": {
-"hash": "d093d68f9d09",
+"hash": "6cbf03fbd6fd",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/chiba-kouritsu/": {
-"hash": "5e6d2c945fa2",
+"hash": "0f4849ca5a3a",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/chugaku-juken/": {
-"hash": "6b0f1132bf96",
+"hash": "9ed60fd1b284",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/eiken/": {
-"hash": "77df24d473bc",
+"hash": "ee331862f885",
+"date": "2026-12-02"
+},
+"/ja/exam-countdown/fukuoka-kouritsu/": {
+"hash": "903273ee9054",
+"date": "2026-12-02"
+},
+"/ja/exam-countdown/hiroshima-kouritsu/": {
+"hash": "21c44900ada3",
+"date": "2026-12-02"
+},
+"/ja/exam-countdown/hokkaido-kouritsu/": {
+"hash": "2a26772bd649",
+"date": "2026-12-02"
+},
+"/ja/exam-countdown/hyogo-kouritsu/": {
+"hash": "f8432634739b",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/kanagawa-kouritsu/": {
-"hash": "dc90e7bf32db",
+"hash": "43e7e3ff4d17",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/kokkouritsu/": {
-"hash": "c867ad50e1a0",
+"hash": "efe09b815b5d",
+"date": "2026-12-02"
+},
+"/ja/exam-countdown/kyoto-kouritsu/": {
+"hash": "e9c8c2a9b609",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/osaka-kouritsu/": {
-"hash": "299cc0a4bcfb",
+"hash": "4795091ff77e",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/saitama-kouritsu/": {
-"hash": "970b800fbc6c",
+"hash": "d60618dc6dcb",
+"date": "2026-12-02"
+},
+"/ja/exam-countdown/shizuoka-kouritsu/": {
+"hash": "6222ad285346",
 "date": "2026-12-02"
 },
 "/ja/exam-countdown/takken/": {
-"hash": "f20210f027dc",
-"date": "2026-12-01"
+"hash": "34194d5f7d82",
+"date": "2026-12-02"
 },
 "/ja/exam-countdown/toritsu/": {
-"hash": "2fdd1aac1041",
+"hash": "f3554f72e8f3",
 "date": "2026-12-02"
 },
 "/ja/exam-timer/": {

@@ -375,6 +375,259 @@
           "q": "Geht der Bildschirm aus?",
           "a": "Im Vollbild bittet der Timer den Browser, den Bildschirm wach zu halten, sofern das unterstützt wird."
         }
+      ],
+      "today": {
+        "utc": 1,
+        "fmt": "{w}, {d}. {mn}",
+        "wd": [
+          "Montag",
+          "Dienstag",
+          "Mittwoch",
+          "Donnerstag",
+          "Freitag",
+          "Samstag",
+          "Sonntag"
+        ],
+        "months": [
+          "Januar",
+          "Februar",
+          "März",
+          "April",
+          "Mai",
+          "Juni",
+          "Juli",
+          "August",
+          "September",
+          "Oktober",
+          "November",
+          "Dezember"
+        ],
+        "prefix": "Heute, {today}: ",
+        "item": "noch <strong>{n} Tage</strong> bis zum {name}",
+        "item1": "noch <strong>1 Tag</strong> bis zum {name}",
+        "sep": "; ",
+        "suffix": ".",
+        "dayof": "Heute, {today}, beginnt das {name}."
+      },
+      "variantsH2": "Abitur 2027: Countdown nach Bundesland",
+      "variants": [
+        {
+          "slug": "abitur-nrw",
+          "label": "Abitur NRW",
+          "title": "Wie viele Tage bis zum Abitur 2027 in NRW? Countdown bis 13. April 2027",
+          "description": "Countdown zum Abitur 2027 in Nordrhein-Westfalen: Die schriftlichen Prüfungen beginnen am Dienstag, 13. April 2027 (Deutsch 27. April, Englisch 30. April, Mathe 5. Mai). Live-Countdown in Tagen, Stunden und Minuten – kostenlos und im Vollbild nutzbar.",
+          "h1": "Abitur 2027 in NRW: Wie viele Tage noch? (ab 13. April 2027)",
+          "lead": "Die schriftlichen Abiturprüfungen 2027 in Nordrhein-Westfalen beginnen am <strong>Dienstag, 13. April 2027</strong> und enden am <strong>Mittwoch, 5. Mai 2027</strong>. Der Countdown zählt bis zum ersten Prüfungstag.",
+          "sections": [
+            {
+              "h2": "Abiturtermine 2027 in NRW",
+              "html": "<div class='table-scroll'><table><tbody><tr><th><strong>Beginn der schriftlichen Prüfungen</strong></th><td><strong>Dienstag, 13. April 2027</strong></td></tr><tr><th>Deutsch</th><td>Dienstag, 27. April 2027 (LK und GK)</td></tr><tr><th>Englisch</th><td>Freitag, 30. April 2027 (LK und GK)</td></tr><tr><th>Mathematik</th><td>Mittwoch, 5. Mai 2027 (LK und GK) – letzter schriftlicher Prüfungstag</td></tr><tr><th>Nachschreibtermine</th><td>10. bis 24. Mai 2027</td></tr><tr><th>Mündliche Prüfungen im 4. Fach</th><td>ab 10. Mai 2027</td></tr><tr><th>Zeugnisausgabe</th><td>spätestens Samstag, 3. Juli 2027</td></tr></tbody></table></div><p>Termine laut Schulministerium NRW, <a href='https://www.standardsicherung.schulministerium.nrw.de/zentralabitur-gost/termine/rahmentermine-und-terminierung-der-schriftlichen-pruefungen-den-1' target='_blank' rel='noopener'>Rahmentermine und Terminierung der schriftlichen Prüfungen (Zentralabitur 2027)</a>. Am 13. April schreiben nur einige Leistungskurse (z. B. Kunst, Musik, Geschichte, Sozialwissenschaften). Maßgeblich sind immer die Angaben deiner Schule.</p>"
+            },
+            {
+              "h2": "So zählt der Countdown",
+              "html": "<p>Die Tage werden nach Datum gezählt: Am Tag vor der ersten Prüfung steht „noch 1 Tag“, am Prüfungstag „D-DAY“. Darunter laufen Stunden, Minuten und Sekunden bis 0:00 Uhr am ersten schriftlichen Prüfungstag – nach der Uhrzeit deines Geräts.</p><p>Je nach Fächern beginnt deine erste eigene Prüfung später. Dann stell den Countdown unter „Prüfungsdatum festlegen“ auf dein Fach um und teil den Link mit deinem Kurs. Mit dem Vollbild-Button (Taste F) läuft er groß auf Schreibtisch oder Smartboard.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "Wann beginnt das Abitur 2027 in NRW?",
+              "a": "Die schriftlichen Prüfungen beginnen am Dienstag, 13. April 2027 und enden am Mittwoch, 5. Mai 2027."
+            },
+            {
+              "q": "Wann sind Deutsch, Englisch und Mathe im Abitur 2027 in NRW?",
+              "a": "Deutsch am Dienstag, 27. April, Englisch am Freitag, 30. April, und Mathematik am Mittwoch, 5. Mai 2027."
+            },
+            {
+              "q": "Kann ich den Countdown auf mein Prüfungsfach umstellen?",
+              "a": "Ja. Öffne „Prüfungsdatum festlegen“, gib Fach und Datum ein und drück Übernehmen. Mit „Link kopieren“ teilst du denselben Countdown."
+            }
+          ],
+          "exam": {
+            "date": "2027-04-13",
+            "time": "",
+            "title": "Abitur 2027 NRW",
+            "note": "Erster schriftlicher Prüfungstag im Abitur 2027 in NRW: Dienstag, 13. April 2027. Der Countdown zählt bis 0:00 Uhr."
+          },
+          "todayName": "Abitur 2027 in NRW"
+        },
+        {
+          "slug": "abitur-bayern",
+          "label": "Abitur Bayern",
+          "title": "Wie viele Tage bis zum Abitur 2027 in Bayern? Countdown bis 21. April 2027",
+          "description": "Countdown zum Abitur 2027 in Bayern: Die schriftlichen Prüfungen beginnen am Mittwoch, 21. April 2027 (Deutsch 27. April, Englisch 30. April, Mathe 5. Mai). Live-Countdown in Tagen, Stunden und Minuten – kostenlos und im Vollbild nutzbar.",
+          "h1": "Abitur 2027 in Bayern: Wie viele Tage noch? (ab 21. April 2027)",
+          "lead": "Die schriftlichen Abiturprüfungen 2027 in Bayern beginnen am <strong>Mittwoch, 21. April 2027</strong> und enden am <strong>Donnerstag, 13. Mai 2027</strong>. Der Countdown zählt bis zum ersten Prüfungstag.",
+          "sections": [
+            {
+              "h2": "Abiturtermine 2027 in Bayern",
+              "html": "<div class='table-scroll'><table><tbody><tr><th><strong>Beginn der schriftlichen Prüfungen</strong></th><td><strong>Mittwoch, 21. April 2027</strong> (Fächer auf erhöhtem Niveau außer Deutsch, Mathematik, Englisch, Französisch, Biologie, Chemie, Physik)</td></tr><tr><th>Deutsch</th><td>Dienstag, 27. April 2027</td></tr><tr><th>Englisch</th><td>Freitag, 30. April 2027</td></tr><tr><th>Mathematik</th><td>Mittwoch, 5. Mai 2027</td></tr><tr><th>Weitere Fächer auf grundlegendem Niveau</th><td>Freitag, 7. Mai 2027</td></tr><tr><th>Letzter schriftlicher Prüfungstag</th><td>Donnerstag, 13. Mai 2027 (Chemie)</td></tr><tr><th>Kolloquien</th><td>31. Mai bis 4. Juni und 7. bis 11. Juni 2027</td></tr><tr><th>Abiturzeugnis</th><td>Freitag, 25. Juni 2027</td></tr></tbody></table></div><p>Termine laut Bayerischem Staatsministerium für Unterricht und Kultus, <a href='https://www.km.bayern.de/termine/pruefungen-und-zeugnisse' target='_blank' rel='noopener'>Prüfungen und Zeugnisse</a> (Gymnasium). Das Abitur an FOS/BOS hat eigene Termine. Maßgeblich sind immer die Angaben deiner Schule.</p>"
+            },
+            {
+              "h2": "So zählt der Countdown",
+              "html": "<p>Die Tage werden nach Datum gezählt: Am Tag vor der ersten Prüfung steht „noch 1 Tag“, am Prüfungstag „D-DAY“. Darunter laufen Stunden, Minuten und Sekunden bis 0:00 Uhr am ersten schriftlichen Prüfungstag – nach der Uhrzeit deines Geräts.</p><p>Je nach Fächern beginnt deine erste eigene Prüfung später. Dann stell den Countdown unter „Prüfungsdatum festlegen“ auf dein Fach um und teil den Link mit deinem Kurs. Mit dem Vollbild-Button (Taste F) läuft er groß auf Schreibtisch oder Smartboard.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "Wann beginnt das Abitur 2027 in Bayern?",
+              "a": "Die schriftlichen Prüfungen beginnen am Mittwoch, 21. April 2027 und enden am Donnerstag, 13. Mai 2027."
+            },
+            {
+              "q": "Wann sind Deutsch, Englisch und Mathe im Abitur 2027 in Bayern?",
+              "a": "Deutsch am Dienstag, 27. April, Englisch am Freitag, 30. April, und Mathematik am Mittwoch, 5. Mai 2027."
+            },
+            {
+              "q": "Kann ich den Countdown auf mein Prüfungsfach umstellen?",
+              "a": "Ja. Öffne „Prüfungsdatum festlegen“, gib Fach und Datum ein und drück Übernehmen. Mit „Link kopieren“ teilst du denselben Countdown."
+            }
+          ],
+          "exam": {
+            "date": "2027-04-21",
+            "time": "",
+            "title": "Abitur 2027 Bayern",
+            "note": "Erster schriftlicher Prüfungstag im Abitur 2027 in Bayern: Mittwoch, 21. April 2027. Der Countdown zählt bis 0:00 Uhr."
+          },
+          "todayName": "Abitur 2027 in Bayern"
+        },
+        {
+          "slug": "abitur-baden-wuerttemberg",
+          "label": "Abitur Baden-Württemberg",
+          "title": "Wie viele Tage bis zum Abitur 2027 in Baden-Württemberg? Countdown bis 16. April 2027",
+          "description": "Countdown zum Abitur 2027 in Baden-Württemberg: Die schriftlichen Prüfungen beginnen am Freitag, 16. April 2027 (Deutsch 27. April, Englisch 30. April, Mathe 5. Mai). Live-Countdown in Tagen, Stunden und Minuten – kostenlos und im Vollbild nutzbar.",
+          "h1": "Abitur 2027 in Baden-Württemberg: Wie viele Tage noch? (ab 16. April 2027)",
+          "lead": "Die schriftlichen Abiturprüfungen 2027 in Baden-Württemberg beginnen am <strong>Freitag, 16. April 2027</strong> und enden am <strong>Mittwoch, 5. Mai 2027</strong>. Der Countdown zählt bis zum ersten Prüfungstag.",
+          "sections": [
+            {
+              "h2": "Abiturtermine 2027 in Baden-Württemberg",
+              "html": "<div class='table-scroll'><table><tbody><tr><th><strong>Beginn der schriftlichen Prüfungen</strong></th><td><strong>Freitag, 16. April 2027</strong> (Biologie)</td></tr><tr><th>Deutsch</th><td>Dienstag, 27. April 2027</td></tr><tr><th>Englisch</th><td>Freitag, 30. April 2027</td></tr><tr><th>Mathematik</th><td>Mittwoch, 5. Mai 2027 – letzter schriftlicher Prüfungstag</td></tr><tr><th>Nachtermine</th><td>4. Mai bis 4. Juni 2027</td></tr><tr><th>Mündliche Prüfungen</th><td>28. Juni bis 8. Juli 2027</td></tr></tbody></table></div><p>Termine laut Kultusministerium Baden-Württemberg, <a href='https://km.baden-wuerttemberg.de/de/schule/gymnasium/termine-und-informationen-zum-abitur' target='_blank' rel='noopener'>Termine und Informationen zum Abitur</a> (allgemein bildende Gymnasien; das berufliche Gymnasium schreibt im selben Zeitraum vom 16. April bis 5. Mai). Maßgeblich sind immer die Angaben deiner Schule.</p>"
+            },
+            {
+              "h2": "So zählt der Countdown",
+              "html": "<p>Die Tage werden nach Datum gezählt: Am Tag vor der ersten Prüfung steht „noch 1 Tag“, am Prüfungstag „D-DAY“. Darunter laufen Stunden, Minuten und Sekunden bis 0:00 Uhr am ersten schriftlichen Prüfungstag – nach der Uhrzeit deines Geräts.</p><p>Je nach Fächern beginnt deine erste eigene Prüfung später. Dann stell den Countdown unter „Prüfungsdatum festlegen“ auf dein Fach um und teil den Link mit deinem Kurs. Mit dem Vollbild-Button (Taste F) läuft er groß auf Schreibtisch oder Smartboard.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "Wann beginnt das Abitur 2027 in Baden-Württemberg?",
+              "a": "Die schriftlichen Prüfungen beginnen am Freitag, 16. April 2027 und enden am Mittwoch, 5. Mai 2027."
+            },
+            {
+              "q": "Wann sind Deutsch, Englisch und Mathe im Abitur 2027 in Baden-Württemberg?",
+              "a": "Deutsch am Dienstag, 27. April, Englisch am Freitag, 30. April, und Mathematik am Mittwoch, 5. Mai 2027."
+            },
+            {
+              "q": "Kann ich den Countdown auf mein Prüfungsfach umstellen?",
+              "a": "Ja. Öffne „Prüfungsdatum festlegen“, gib Fach und Datum ein und drück Übernehmen. Mit „Link kopieren“ teilst du denselben Countdown."
+            }
+          ],
+          "exam": {
+            "date": "2027-04-16",
+            "time": "",
+            "title": "Abitur 2027 Baden-Württemberg",
+            "note": "Erster schriftlicher Prüfungstag im Abitur 2027 in Baden-Württemberg: Freitag, 16. April 2027. Der Countdown zählt bis 0:00 Uhr."
+          },
+          "todayName": "Abitur 2027 in Baden-Württemberg"
+        },
+        {
+          "slug": "abitur-niedersachsen",
+          "label": "Abitur Niedersachsen",
+          "title": "Wie viele Tage bis zum Abitur 2027 in Niedersachsen? Countdown bis 7. April 2027",
+          "description": "Countdown zum Abitur 2027 in Niedersachsen: Die schriftlichen Prüfungen beginnen am Mittwoch, 7. April 2027 (Deutsch 27. April, Englisch 30. April, Mathe 5. Mai). Live-Countdown in Tagen, Stunden und Minuten – kostenlos und im Vollbild nutzbar.",
+          "h1": "Abitur 2027 in Niedersachsen: Wie viele Tage noch? (ab 7. April 2027)",
+          "lead": "Die schriftlichen Abiturprüfungen 2027 in Niedersachsen beginnen am <strong>Mittwoch, 7. April 2027</strong> und enden am <strong>Donnerstag, 13. Mai 2027</strong>. Der Countdown zählt bis zum ersten Prüfungstag.",
+          "sections": [
+            {
+              "h2": "Abiturtermine 2027 in Niedersachsen",
+              "html": "<div class='table-scroll'><table><tbody><tr><th>Sprechprüfung (neu beginnendes Französisch/Spanisch)</th><td>Dienstag, 6. April 2027</td></tr><tr><th><strong>Erste schriftliche Prüfung</strong></th><td><strong>Mittwoch, 7. April 2027</strong> (Geschichte)</td></tr><tr><th>Deutsch</th><td>Dienstag, 27. April 2027</td></tr><tr><th>Englisch</th><td>Freitag, 30. April 2027</td></tr><tr><th>Mathematik</th><td>Mittwoch, 5. Mai 2027</td></tr><tr><th>Letzter schriftlicher Prüfungstag</th><td>Donnerstag, 13. Mai 2027 (Chemie)</td></tr><tr><th>1. Nachschreibtermin</th><td>11. Mai bis 7. Juni 2027</td></tr><tr><th>Mündliche Prüfungen</th><td>19. Mai bis 7. Juni 2027</td></tr><tr><th>Zeugnisse</th><td>1. bis 3. Juli 2027</td></tr></tbody></table></div><p>Termine laut Niedersächsischem Kultusministerium, <a href='https://www.mk.niedersachsen.de/download/99040/Abiturtermine_2027.pdf' target='_blank' rel='noopener'>Termine für die Abiturprüfungen 2027</a>. Maßgeblich sind immer die Angaben deiner Schule.</p>"
+            },
+            {
+              "h2": "So zählt der Countdown",
+              "html": "<p>Die Tage werden nach Datum gezählt: Am Tag vor der ersten Prüfung steht „noch 1 Tag“, am Prüfungstag „D-DAY“. Darunter laufen Stunden, Minuten und Sekunden bis 0:00 Uhr am ersten schriftlichen Prüfungstag – nach der Uhrzeit deines Geräts.</p><p>Je nach Fächern beginnt deine erste eigene Prüfung später. Dann stell den Countdown unter „Prüfungsdatum festlegen“ auf dein Fach um und teil den Link mit deinem Kurs. Mit dem Vollbild-Button (Taste F) läuft er groß auf Schreibtisch oder Smartboard.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "Wann beginnt das Abitur 2027 in Niedersachsen?",
+              "a": "Die schriftlichen Prüfungen beginnen am Mittwoch, 7. April 2027 und enden am Donnerstag, 13. Mai 2027."
+            },
+            {
+              "q": "Wann sind Deutsch, Englisch und Mathe im Abitur 2027 in Niedersachsen?",
+              "a": "Deutsch am Dienstag, 27. April, Englisch am Freitag, 30. April, und Mathematik am Mittwoch, 5. Mai 2027."
+            },
+            {
+              "q": "Kann ich den Countdown auf mein Prüfungsfach umstellen?",
+              "a": "Ja. Öffne „Prüfungsdatum festlegen“, gib Fach und Datum ein und drück Übernehmen. Mit „Link kopieren“ teilst du denselben Countdown."
+            }
+          ],
+          "exam": {
+            "date": "2027-04-07",
+            "time": "",
+            "title": "Abitur 2027 Niedersachsen",
+            "note": "Erster schriftlicher Prüfungstag im Abitur 2027 in Niedersachsen: Mittwoch, 7. April 2027. Der Countdown zählt bis 0:00 Uhr."
+          },
+          "todayName": "Abitur 2027 in Niedersachsen"
+        },
+        {
+          "slug": "abitur-hessen",
+          "label": "Abitur Hessen",
+          "title": "Wie viele Tage bis zum Abitur 2027 in Hessen? Countdown bis 15. April 2027",
+          "description": "Countdown zum Abitur 2027 in Hessen: Die schriftlichen Prüfungen beginnen am Donnerstag, 15. April 2027 (Deutsch 27. April, Englisch 30. April, Mathe 5. Mai). Live-Countdown in Tagen, Stunden und Minuten – kostenlos und im Vollbild nutzbar.",
+          "h1": "Abitur 2027 in Hessen: Wie viele Tage noch? (ab 15. April 2027)",
+          "lead": "Die schriftlichen Abiturprüfungen 2027 in Hessen beginnen am <strong>Donnerstag, 15. April 2027</strong> und enden am <strong>Mittwoch, 5. Mai 2027</strong>. Der Countdown zählt bis zum ersten Prüfungstag.",
+          "sections": [
+            {
+              "h2": "Abiturtermine 2027 in Hessen",
+              "html": "<div class='table-scroll'><table><tbody><tr><th><strong>Beginn der schriftlichen Prüfungen</strong></th><td><strong>Donnerstag, 15. April 2027</strong> (Grundkurse)</td></tr><tr><th>Deutsch</th><td>Dienstag, 27. April 2027 (LK und GK)</td></tr><tr><th>Englisch</th><td>Freitag, 30. April 2027 (LK und GK)</td></tr><tr><th>Mathematik</th><td>Mittwoch, 5. Mai 2027 (LK und GK) – letzter schriftlicher Prüfungstag</td></tr><tr><th>Nachprüfungen</th><td>18. Mai bis 3. Juni 2027</td></tr></tbody></table></div><p>Termine laut Hessischem Kultusministerium, <a href='https://kultus.hessen.de/schulsystem/schulformen-und-bildungsgaenge/gymnasium/landesabitur/termine-landesabitur' target='_blank' rel='noopener'>Termine Landesabitur 2027</a>. Maßgeblich sind immer die Angaben deiner Schule.</p>"
+            },
+            {
+              "h2": "So zählt der Countdown",
+              "html": "<p>Die Tage werden nach Datum gezählt: Am Tag vor der ersten Prüfung steht „noch 1 Tag“, am Prüfungstag „D-DAY“. Darunter laufen Stunden, Minuten und Sekunden bis 0:00 Uhr am ersten schriftlichen Prüfungstag – nach der Uhrzeit deines Geräts.</p><p>Je nach Fächern beginnt deine erste eigene Prüfung später. Dann stell den Countdown unter „Prüfungsdatum festlegen“ auf dein Fach um und teil den Link mit deinem Kurs. Mit dem Vollbild-Button (Taste F) läuft er groß auf Schreibtisch oder Smartboard.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "Wann beginnt das Abitur 2027 in Hessen?",
+              "a": "Die schriftlichen Prüfungen beginnen am Donnerstag, 15. April 2027 und enden am Mittwoch, 5. Mai 2027."
+            },
+            {
+              "q": "Wann sind Deutsch, Englisch und Mathe im Abitur 2027 in Hessen?",
+              "a": "Deutsch am Dienstag, 27. April, Englisch am Freitag, 30. April, und Mathematik am Mittwoch, 5. Mai 2027."
+            },
+            {
+              "q": "Kann ich den Countdown auf mein Prüfungsfach umstellen?",
+              "a": "Ja. Öffne „Prüfungsdatum festlegen“, gib Fach und Datum ein und drück Übernehmen. Mit „Link kopieren“ teilst du denselben Countdown."
+            }
+          ],
+          "exam": {
+            "date": "2027-04-15",
+            "time": "",
+            "title": "Abitur 2027 Hessen",
+            "note": "Erster schriftlicher Prüfungstag im Abitur 2027 in Hessen: Donnerstag, 15. April 2027. Der Countdown zählt bis 0:00 Uhr."
+          },
+          "todayName": "Abitur 2027 in Hessen"
+        }
+      ],
+      "links": [
+        {
+          "label": "Abitur NRW",
+          "href": "abitur-nrw/"
+        },
+        {
+          "label": "Abitur Bayern",
+          "href": "abitur-bayern/"
+        },
+        {
+          "label": "Abitur Baden-Württemberg",
+          "href": "abitur-baden-wuerttemberg/"
+        },
+        {
+          "label": "Abitur Niedersachsen",
+          "href": "abitur-niedersachsen/"
+        },
+        {
+          "label": "Abitur Hessen",
+          "href": "abitur-hessen/"
+        }
       ]
     },
     "study-stopwatch": {

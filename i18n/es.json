@@ -375,6 +375,302 @@
           "q": "¿Se apagará la pantalla?",
           "a": "En pantalla completa el temporizador pide al navegador que mantenga la pantalla encendida, si es compatible."
         }
+      ],
+      "today": {
+        "utc": 1,
+        "fmt": "{w} {d} de {mn}",
+        "wd": [
+          "lunes",
+          "martes",
+          "miércoles",
+          "jueves",
+          "viernes",
+          "sábado",
+          "domingo"
+        ],
+        "months": [
+          "enero",
+          "febrero",
+          "marzo",
+          "abril",
+          "mayo",
+          "junio",
+          "julio",
+          "agosto",
+          "septiembre",
+          "octubre",
+          "noviembre",
+          "diciembre"
+        ],
+        "prefix": "Hoy, {today}: ",
+        "item": "faltan <strong>{n} días</strong> para la {name}",
+        "item1": "falta <strong>1 día</strong> para la {name}",
+        "sep": "; ",
+        "suffix": ".",
+        "dayof": "Hoy, {today}, empieza la {name}."
+      },
+      "variantsH2": "Cuenta atrás para la PAU 2027 por comunidad",
+      "variants": [
+        {
+          "slug": "pau-andalucia",
+          "label": "PAU Andalucía",
+          "title": "¿Cuántos días faltan para la PAU 2027 en Andalucía? Cuenta atrás al 1 de junio",
+          "description": "Cuenta atrás para la PAU 2027 (Selectividad) en Andalucía: la convocatoria ordinaria es el 1, 2 y 3 de junio de 2027 y la extraordinaria el 29 y 30 de junio y el 1 de julio de 2027. Días, horas y minutos en tiempo real, gratis y a pantalla completa.",
+          "h1": "PAU 2027 en Andalucía: ¿cuántos días faltan? (1 de junio de 2027)",
+          "lead": "La convocatoria ordinaria de la PAU 2027 (Selectividad) en Andalucía es el <strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong>. La cuenta atrás llega hasta las 0:00 del primer día de examen.",
+          "sections": [
+            {
+              "h2": "Fechas de la PAU 2027 en Andalucía",
+              "html": "<div class='table-scroll'><table><tbody><tr><th><strong>Convocatoria ordinaria</strong></th><td><strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong></td></tr><tr><th>Convocatoria extraordinaria</th><td>martes 29 y miércoles 30 de junio y jueves 1 de julio de 2027</td></tr></tbody></table></div><p>Fechas según la Resolución de 10 de noviembre de 2026 de la Dirección General de Coordinación Universitaria (<a href='https://juntadeandalucia.es/boja/2026/221/43' target='_blank' rel='noopener'>BOJA nº 221, 16/11/2026</a>). Si dos exámenes coinciden, la prueba de incompatibilidad se hace la mañana siguiente al último día. Consulta siempre la información oficial de tu universidad antes del examen.</p>"
+            },
+            {
+              "h2": "Cómo se cuentan los días",
+              "html": "<p>Los días que faltan se cuentan por fecha: el día anterior al examen es «falta 1 día» y el mismo día del examen, «D-DAY». Debajo, el contador muestra las horas, minutos y segundos que quedan hasta las 0:00 del primer día de la convocatoria ordinaria, según la hora de tu dispositivo.</p><p>Con el botón de pantalla completa (tecla F) puedes dejarla en el escritorio o en la pizarra de clase. Si tu primer examen es otro día, cambia la fecha en «Fija la fecha de tu examen» y comparte el enlace con tu grupo.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "¿Cuándo es la PAU 2027 en Andalucía?",
+              "a": "La convocatoria ordinaria de la PAU 2027 en Andalucía es el martes 1, miércoles 2 y jueves 3 de junio de 2027."
+            },
+            {
+              "q": "¿Y la convocatoria extraordinaria?",
+              "a": "La convocatoria extraordinaria es el 29 y 30 de junio y el 1 de julio de 2027."
+            },
+            {
+              "q": "¿Puedo poner la fecha de mi primer examen?",
+              "a": "Sí. Abre «Fija la fecha de tu examen», escribe el nombre y la fecha y pulsa Aplicar. Con «Copiar enlace» compartes la misma cuenta atrás."
+            }
+          ],
+          "exam": {
+            "date": "2027-06-01",
+            "time": "",
+            "title": "PAU 2027 Andalucía",
+            "note": "Convocatoria ordinaria de la PAU 2027 en Andalucía: 1, 2 y 3 de junio de 2027. La cuenta atrás llega a las 0:00 del 1 de junio."
+          },
+          "todayName": "PAU 2027 en Andalucía"
+        },
+        {
+          "slug": "pau-cataluna",
+          "label": "PAU Cataluña",
+          "title": "¿Cuántos días faltan para la PAU 2027 en Cataluña? Cuenta atrás al 1 de junio",
+          "description": "Cuenta atrás para la PAU 2027 (Selectividad) en Cataluña: la convocatoria ordinaria es el 1, 2 y 3 de junio de 2027 y la extraordinaria el 6, 7 y 8 de julio de 2027 (por primera vez en julio y no en septiembre). Días, horas y minutos en tiempo real, gratis y a pantalla completa.",
+          "h1": "PAU 2027 en Cataluña: ¿cuántos días faltan? (1 de junio de 2027)",
+          "lead": "La convocatoria ordinaria de la PAU 2027 (Selectividad) en Cataluña es el <strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong>. La cuenta atrás llega hasta las 0:00 del primer día de examen.",
+          "sections": [
+            {
+              "h2": "Fechas de la PAU 2027 en Cataluña",
+              "html": "<div class='table-scroll'><table><tbody><tr><th><strong>Convocatoria ordinaria</strong></th><td><strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong></td></tr><tr><th>Tribunal especial de incidencias</th><td>martes 8, miércoles 9 y jueves 10 de junio de 2027</td></tr><tr><th>Convocatoria extraordinaria</th><td>martes 6, miércoles 7 y jueves 8 de julio de 2027</td></tr></tbody></table></div><p>Fechas según la Generalitat de Catalunya, <a href='https://universitats.gencat.cat/ca/pau/dia-prova/' target='_blank' rel='noopener'>«Dia de la prova»</a>. Las fechas de matrícula y de notas de 2027 todavía no están publicadas. Consulta siempre la información oficial de tu universidad antes del examen.</p>"
+            },
+            {
+              "h2": "Cómo se cuentan los días",
+              "html": "<p>Los días que faltan se cuentan por fecha: el día anterior al examen es «falta 1 día» y el mismo día del examen, «D-DAY». Debajo, el contador muestra las horas, minutos y segundos que quedan hasta las 0:00 del primer día de la convocatoria ordinaria, según la hora de tu dispositivo.</p><p>Con el botón de pantalla completa (tecla F) puedes dejarla en el escritorio o en la pizarra de clase. Si tu primer examen es otro día, cambia la fecha en «Fija la fecha de tu examen» y comparte el enlace con tu grupo.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "¿Cuándo es la PAU 2027 en Cataluña?",
+              "a": "La convocatoria ordinaria de la PAU 2027 en Cataluña es el martes 1, miércoles 2 y jueves 3 de junio de 2027."
+            },
+            {
+              "q": "¿Y la convocatoria extraordinaria?",
+              "a": "La convocatoria extraordinaria es el 6, 7 y 8 de julio de 2027 (por primera vez en julio y no en septiembre)."
+            },
+            {
+              "q": "¿Puedo poner la fecha de mi primer examen?",
+              "a": "Sí. Abre «Fija la fecha de tu examen», escribe el nombre y la fecha y pulsa Aplicar. Con «Copiar enlace» compartes la misma cuenta atrás."
+            }
+          ],
+          "exam": {
+            "date": "2027-06-01",
+            "time": "",
+            "title": "PAU 2027 Cataluña",
+            "note": "Convocatoria ordinaria de la PAU 2027 en Cataluña: 1, 2 y 3 de junio de 2027. La cuenta atrás llega a las 0:00 del 1 de junio."
+          },
+          "todayName": "PAU 2027 en Cataluña"
+        },
+        {
+          "slug": "pau-comunitat-valenciana",
+          "label": "PAU Comunitat Valenciana",
+          "title": "¿Cuántos días faltan para la PAU 2027 en la Comunitat Valenciana? Cuenta atrás al 1 de junio",
+          "description": "Cuenta atrás para la PAU 2027 (Selectividad) en la Comunitat Valenciana: la convocatoria ordinaria es el 1, 2 y 3 de junio de 2027 y la extraordinaria el 30 de junio y el 1 y 2 de julio de 2027. Días, horas y minutos en tiempo real, gratis y a pantalla completa.",
+          "h1": "PAU 2027 en la Comunitat Valenciana: ¿cuántos días faltan? (1 de junio de 2027)",
+          "lead": "La convocatoria ordinaria de la PAU 2027 (Selectividad) en la Comunitat Valenciana es el <strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong>. La cuenta atrás llega hasta las 0:00 del primer día de examen.",
+          "sections": [
+            {
+              "h2": "Fechas de la PAU 2027 en la Comunitat Valenciana",
+              "html": "<div class='table-scroll'><table><tbody><tr><th>Matrícula (ordinaria)</th><td>del lunes 17 al viernes 21 de mayo de 2027 (último día hasta las 14:00)</td></tr><tr><th><strong>Convocatoria ordinaria</strong></th><td><strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong> (si hay coincidencias, puede haber algún examen el viernes 4)</td></tr><tr><th>Notas (ordinaria)</th><td>viernes 11 de junio de 2027, desde las 13:00</td></tr><tr><th>Matrícula (extraordinaria)</th><td>del lunes 14 al jueves 17 de junio de 2027</td></tr><tr><th>Convocatoria extraordinaria</th><td>miércoles 30 de junio, jueves 1 y viernes 2 de julio de 2027</td></tr><tr><th>Notas (extraordinaria)</th><td>miércoles 7 de julio de 2027, desde las 17:00</td></tr></tbody></table></div><p>Fechas según el <a href='https://web.ua.es/va/oia/tramits/calendari-tramits.html' target='_blank' rel='noopener'>calendario de trámites de la Universitat d'Alacant</a>. Consulta siempre la información oficial de tu universidad antes del examen.</p>"
+            },
+            {
+              "h2": "Cómo se cuentan los días",
+              "html": "<p>Los días que faltan se cuentan por fecha: el día anterior al examen es «falta 1 día» y el mismo día del examen, «D-DAY». Debajo, el contador muestra las horas, minutos y segundos que quedan hasta las 0:00 del primer día de la convocatoria ordinaria, según la hora de tu dispositivo.</p><p>Con el botón de pantalla completa (tecla F) puedes dejarla en el escritorio o en la pizarra de clase. Si tu primer examen es otro día, cambia la fecha en «Fija la fecha de tu examen» y comparte el enlace con tu grupo.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "¿Cuándo es la PAU 2027 en la Comunitat Valenciana?",
+              "a": "La convocatoria ordinaria de la PAU 2027 en la Comunitat Valenciana es el martes 1, miércoles 2 y jueves 3 de junio de 2027."
+            },
+            {
+              "q": "¿Y la convocatoria extraordinaria?",
+              "a": "La convocatoria extraordinaria es el 30 de junio y el 1 y 2 de julio de 2027."
+            },
+            {
+              "q": "¿Puedo poner la fecha de mi primer examen?",
+              "a": "Sí. Abre «Fija la fecha de tu examen», escribe el nombre y la fecha y pulsa Aplicar. Con «Copiar enlace» compartes la misma cuenta atrás."
+            }
+          ],
+          "exam": {
+            "date": "2027-06-01",
+            "time": "",
+            "title": "PAU 2027 Comunitat Valenciana",
+            "note": "Convocatoria ordinaria de la PAU 2027 en la Comunitat Valenciana: 1, 2 y 3 de junio de 2027. La cuenta atrás llega a las 0:00 del 1 de junio."
+          },
+          "todayName": "PAU 2027 en la Comunitat Valenciana"
+        },
+        {
+          "slug": "pau-castilla-y-leon",
+          "label": "PAU Castilla y León",
+          "title": "¿Cuántos días faltan para la PAU 2027 en Castilla y León? Cuenta atrás al 1 de junio",
+          "description": "Cuenta atrás para la PAU 2027 (Selectividad) en Castilla y León: la convocatoria ordinaria es el 1, 2 y 3 de junio de 2027 y la extraordinaria el 30 de junio y el 1 y 2 de julio de 2027. Días, horas y minutos en tiempo real, gratis y a pantalla completa.",
+          "h1": "PAU 2027 en Castilla y León: ¿cuántos días faltan? (1 de junio de 2027)",
+          "lead": "La convocatoria ordinaria de la PAU 2027 (Selectividad) en Castilla y León es el <strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong>. La cuenta atrás llega hasta las 0:00 del primer día de examen.",
+          "sections": [
+            {
+              "h2": "Fechas de la PAU 2027 en Castilla y León",
+              "html": "<div class='table-scroll'><table><tbody><tr><th><strong>Convocatoria ordinaria</strong></th><td><strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong></td></tr><tr><th>Convocatoria extraordinaria</th><td>miércoles 30 de junio, jueves 1 y viernes 2 de julio de 2027</td></tr></tbody></table></div><p>Fechas según la <a href='https://pruebasdeacceso.uva.es/1.ebau/' target='_blank' rel='noopener'>página de la PAU de la Universidad de Valladolid</a> (la Universidad de León publica las mismas). Las fechas de matrícula y de notas todavía no están publicadas. Consulta siempre la información oficial de tu universidad antes del examen.</p>"
+            },
+            {
+              "h2": "Cómo se cuentan los días",
+              "html": "<p>Los días que faltan se cuentan por fecha: el día anterior al examen es «falta 1 día» y el mismo día del examen, «D-DAY». Debajo, el contador muestra las horas, minutos y segundos que quedan hasta las 0:00 del primer día de la convocatoria ordinaria, según la hora de tu dispositivo.</p><p>Con el botón de pantalla completa (tecla F) puedes dejarla en el escritorio o en la pizarra de clase. Si tu primer examen es otro día, cambia la fecha en «Fija la fecha de tu examen» y comparte el enlace con tu grupo.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "¿Cuándo es la PAU 2027 en Castilla y León?",
+              "a": "La convocatoria ordinaria de la PAU 2027 en Castilla y León es el martes 1, miércoles 2 y jueves 3 de junio de 2027."
+            },
+            {
+              "q": "¿Y la convocatoria extraordinaria?",
+              "a": "La convocatoria extraordinaria es el 30 de junio y el 1 y 2 de julio de 2027."
+            },
+            {
+              "q": "¿Puedo poner la fecha de mi primer examen?",
+              "a": "Sí. Abre «Fija la fecha de tu examen», escribe el nombre y la fecha y pulsa Aplicar. Con «Copiar enlace» compartes la misma cuenta atrás."
+            }
+          ],
+          "exam": {
+            "date": "2027-06-01",
+            "time": "",
+            "title": "PAU 2027 Castilla y León",
+            "note": "Convocatoria ordinaria de la PAU 2027 en Castilla y León: 1, 2 y 3 de junio de 2027. La cuenta atrás llega a las 0:00 del 1 de junio."
+          },
+          "todayName": "PAU 2027 en Castilla y León"
+        },
+        {
+          "slug": "pau-murcia",
+          "label": "PAU Región de Murcia",
+          "title": "¿Cuántos días faltan para la PAU 2027 en la Región de Murcia? Cuenta atrás al 1 de junio",
+          "description": "Cuenta atrás para la PAU 2027 (Selectividad) en la Región de Murcia: la convocatoria ordinaria es el 1, 2 y 3 de junio de 2027 y la extraordinaria el 29 y 30 de junio y el 1 de julio de 2027. Días, horas y minutos en tiempo real, gratis y a pantalla completa.",
+          "h1": "PAU 2027 en la Región de Murcia: ¿cuántos días faltan? (1 de junio de 2027)",
+          "lead": "La convocatoria ordinaria de la PAU 2027 (Selectividad) en la Región de Murcia es el <strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong>. La cuenta atrás llega hasta las 0:00 del primer día de examen.",
+          "sections": [
+            {
+              "h2": "Fechas de la PAU 2027 en la Región de Murcia",
+              "html": "<div class='table-scroll'><table><tbody><tr><th>Matrícula (ordinaria)</th><td>del lunes 10 al martes 25 de mayo de 2027 (hasta las 12:00)</td></tr><tr><th><strong>Convocatoria ordinaria</strong></th><td><strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong></td></tr><tr><th>Notas provisionales (ordinaria)</th><td>martes 8 de junio de 2027, 13:00</td></tr><tr><th>Convocatoria extraordinaria</th><td>martes 29 y miércoles 30 de junio y jueves 1 de julio de 2027</td></tr><tr><th>Notas provisionales (extraordinaria)</th><td>martes 6 de julio de 2027, 15:00</td></tr></tbody></table></div><p>Fechas según el <a href='https://admision.upct.es/pruebas-de-acceso/evaluacion-de-bachillerato-acceso-a-la-universidad' target='_blank' rel='noopener'>calendario PAU 2027 de la Universidad Politécnica de Cartagena</a>. Consulta siempre la información oficial de tu universidad antes del examen.</p>"
+            },
+            {
+              "h2": "Cómo se cuentan los días",
+              "html": "<p>Los días que faltan se cuentan por fecha: el día anterior al examen es «falta 1 día» y el mismo día del examen, «D-DAY». Debajo, el contador muestra las horas, minutos y segundos que quedan hasta las 0:00 del primer día de la convocatoria ordinaria, según la hora de tu dispositivo.</p><p>Con el botón de pantalla completa (tecla F) puedes dejarla en el escritorio o en la pizarra de clase. Si tu primer examen es otro día, cambia la fecha en «Fija la fecha de tu examen» y comparte el enlace con tu grupo.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "¿Cuándo es la PAU 2027 en la Región de Murcia?",
+              "a": "La convocatoria ordinaria de la PAU 2027 en la Región de Murcia es el martes 1, miércoles 2 y jueves 3 de junio de 2027."
+            },
+            {
+              "q": "¿Y la convocatoria extraordinaria?",
+              "a": "La convocatoria extraordinaria es el 29 y 30 de junio y el 1 de julio de 2027."
+            },
+            {
+              "q": "¿Puedo poner la fecha de mi primer examen?",
+              "a": "Sí. Abre «Fija la fecha de tu examen», escribe el nombre y la fecha y pulsa Aplicar. Con «Copiar enlace» compartes la misma cuenta atrás."
+            }
+          ],
+          "exam": {
+            "date": "2027-06-01",
+            "time": "",
+            "title": "PAU 2027 Región de Murcia",
+            "note": "Convocatoria ordinaria de la PAU 2027 en la Región de Murcia: 1, 2 y 3 de junio de 2027. La cuenta atrás llega a las 0:00 del 1 de junio."
+          },
+          "todayName": "PAU 2027 en la Región de Murcia"
+        },
+        {
+          "slug": "pau-aragon",
+          "label": "PAU Aragón",
+          "title": "¿Cuántos días faltan para la PAU 2027 en Aragón? Cuenta atrás al 1 de junio",
+          "description": "Cuenta atrás para la PAU 2027 (Selectividad) en Aragón: la convocatoria ordinaria es el 1, 2 y 3 de junio de 2027 y la extraordinaria el 29 y 30 de junio y el 1 de julio de 2027. Días, horas y minutos en tiempo real, gratis y a pantalla completa.",
+          "h1": "PAU 2027 en Aragón: ¿cuántos días faltan? (1 de junio de 2027)",
+          "lead": "La convocatoria ordinaria de la PAU 2027 (Selectividad) en Aragón es el <strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong>. La cuenta atrás llega hasta las 0:00 del primer día de examen.",
+          "sections": [
+            {
+              "h2": "Fechas de la PAU 2027 en Aragón",
+              "html": "<div class='table-scroll'><table><tbody><tr><th><strong>Convocatoria ordinaria</strong></th><td><strong>martes 1, miércoles 2 y jueves 3 de junio de 2027</strong></td></tr><tr><th>Convocatoria extraordinaria</th><td>martes 29 y miércoles 30 de junio y jueves 1 de julio de 2027</td></tr></tbody></table></div><p>Fechas según el <a href='https://academico.unizar.es/sites/academico/files/archivos/acceso/accescomis/reuni/20260513fecha.pdf' target='_blank' rel='noopener'>acuerdo de 13 de mayo de 2026 de la Comisión Organizadora de la PAU (Universidad de Zaragoza)</a>. Consulta siempre la información oficial de tu universidad antes del examen.</p>"
+            },
+            {
+              "h2": "Cómo se cuentan los días",
+              "html": "<p>Los días que faltan se cuentan por fecha: el día anterior al examen es «falta 1 día» y el mismo día del examen, «D-DAY». Debajo, el contador muestra las horas, minutos y segundos que quedan hasta las 0:00 del primer día de la convocatoria ordinaria, según la hora de tu dispositivo.</p><p>Con el botón de pantalla completa (tecla F) puedes dejarla en el escritorio o en la pizarra de clase. Si tu primer examen es otro día, cambia la fecha en «Fija la fecha de tu examen» y comparte el enlace con tu grupo.</p>"
+            }
+          ],
+          "faq": [
+            {
+              "q": "¿Cuándo es la PAU 2027 en Aragón?",
+              "a": "La convocatoria ordinaria de la PAU 2027 en Aragón es el martes 1, miércoles 2 y jueves 3 de junio de 2027."
+            },
+            {
+              "q": "¿Y la convocatoria extraordinaria?",
+              "a": "La convocatoria extraordinaria es el 29 y 30 de junio y el 1 de julio de 2027."
+            },
+            {
+              "q": "¿Puedo poner la fecha de mi primer examen?",
+              "a": "Sí. Abre «Fija la fecha de tu examen», escribe el nombre y la fecha y pulsa Aplicar. Con «Copiar enlace» compartes la misma cuenta atrás."
+            }
+          ],
+          "exam": {
+            "date": "2027-06-01",
+            "time": "",
+            "title": "PAU 2027 Aragón",
+            "note": "Convocatoria ordinaria de la PAU 2027 en Aragón: 1, 2 y 3 de junio de 2027. La cuenta atrás llega a las 0:00 del 1 de junio."
+          },
+          "todayName": "PAU 2027 en Aragón"
+        }
+      ],
+      "links": [
+        {
+          "label": "PAU Andalucía",
+          "href": "pau-andalucia/"
+        },
+        {
+          "label": "PAU Cataluña",
+          "href": "pau-cataluna/"
+        },
+        {
+          "label": "PAU Comunitat Valenciana",
+          "href": "pau-comunitat-valenciana/"
+        },
+        {
+          "label": "PAU Castilla y León",
+          "href": "pau-castilla-y-leon/"
+        },
+        {
+          "label": "PAU Región de Murcia",
+          "href": "pau-murcia/"
+        },
+        {
+          "label": "PAU Aragón",
+          "href": "pau-aragon/"
+        }
       ]
     },
     "study-stopwatch": {
