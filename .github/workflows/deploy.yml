@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "5 15 * * *"  # 매일 00:05 KST — 카운트다운 페이지의 '오늘 기준 남은 날수'를 새로 박는다 (build.py today_count)
 
 permissions:
   contents: read
@@ -35,5 +37,6 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
       - name: IndexNow
+        if: github.event_name != 'schedule'  # 예약 빌드는 내용이 같으니 직전 커밋 변경분을 매일 다시 보내지 않는다
         continue-on-error: true
         run: python indexnow.py

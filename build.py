@@ -37,6 +37,7 @@ NOINDEX = []  # 검색 제외(noindex) 페이지 — 사이트맵에서 빼고 p
 PAGE_DATES_F = ROOT / "data" / "page_dates.json"
 PAGE_DATES = json.loads(PAGE_DATES_F.read_text("utf-8")) if PAGE_DATES_F.exists() else {}
 IS_CI = bool(os.environ.get("CI"))
+KST = datetime.timezone(datetime.timedelta(hours=9))  # 카운트다운 '오늘 기준 남은 날수'는 한국·일본 날짜(UTC+9)로 센다
 
 
 def esc(s):
@@ -211,9 +212,38 @@ def page_date(path, title, description, body):
     return PAGE_DATES.get(path, {}).get("date", TODAY)
 
 
-def write_page(path, lang, kind, title, description, body, alts, xdef, scripts="", ld=None, current=None, noindex=False):
+def today_count(t, targets):
+    """카운트다운 '오늘 기준 남은 날수' 문장 (도구 i18n의 today 템플릿). 검색 결과 설명에 숫자가 보이게 정적 HTML에 박는다
+    (12/2 — 共テまで何日 상위 사이트는 모두 'あと○日'을 보여 주는데 우리는 JS 계산 전 '-'만 있었다).
+    deploy.yml 예약 빌드가 매일 0:05(KST)에 숫자를 바꾼다. 지난 일정은 빼고, 남은 게 없으면 None."""
+    T = t.get("today")
+    if not T or not targets:
+        return None
+    now = datetime.datetime.now(KST).date()
+    today = T["fmt"].format(m=now.month, d=now.day, w=T["wd"][now.weekday()])
+    items, dayof, first = [], [], None
+    for x in targets:
+        if not x.get("date"):
+            continue
+        n = (datetime.date.fromisoformat(x["date"]) - now).days
+        if n < 0:
+            continue
+        first = first or (x["name"], n)
+        if n == 0:
+            dayof.append(T["dayof"].format(today=today, name=x["name"]))
+        else:
+            items.append(T["item"].format(name=x["name"], n=n))
+    if not first:
+        return None
+    line = " ".join(dayof + ([T["prefix"].format(today=today) + T["sep"].join(items) + T["suffix"]] if items else []))
+    return {"%%TD_TODAY%%": line, "%%TD_TODAY_TXT%%": esc(strip_tags(line)),
+            "%%TD_DDAY%%": "D-DAY" if first[1] == 0 else f"D-{first[1]}", "%%TD_NAME%%": esc(first[0])}
+
+
+def write_page(path, lang, kind, title, description, body, alts, xdef, scripts="", ld=None, current=None, noindex=False, subs=None):
     S = L[lang]
-    modified = page_date(path, title, description, body)  # 수정일 줄을 넣기 전 본문으로 판단
+    # 수정일 줄을 넣기 전 본문으로 판단. 매일 바뀌는 값(subs)은 자리표시자 상태로 해시해 수정일이 매일 바뀌지 않게 한다
+    modified = page_date(path, title, description, body)
     if kind == "tool":
         body += f'<p class="page-updated">{esc(S["ui"]["lastUpdated"])}: <time datetime="{modified}">{modified}</time> · {esc(SITE["brand"])}</p>'
         for o in ld or []:
@@ -237,7 +267,10 @@ def write_page(path, lang, kind, title, description, body, alts, xdef, scripts="
     }
     out = DIST / path.lstrip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(render(BASE_TPL, ctx, path), "utf-8")
+    page = render(BASE_TPL, ctx, path)
+    for k, val in (subs or {}).items():
+        page = page.replace(k, val)
+    out.write_text(page, "utf-8")
     (NOINDEX if noindex else SITEMAP).append((path, alts, modified))
 
 
@@ -319,11 +352,20 @@ def build_tool(lang, slug, v=None):
     cheer = cheer_cfg(lang, slug, v)
     if cheer:
         frag += '<p class="cheer" id="tdCheer" data-nosnippet hidden></p>'
+    lead, desc, subs = P["lead"], P["description"], None
+    if slug == "exam-countdown":  # 오늘 기준 남은 날수를 리드·설명·D-표시에 (today_count)
+        targets = ([{"name": v.get("todayName") or v["exam"]["title"], "date": v["exam"].get("date")}] if v.get("exam") else []) if v else t.get("todayTargets", [])
+        subs = today_count(t, targets)
+        if subs:
+            lead = '<span class="today-count">%%TD_TODAY%%</span> ' + lead
+            desc = "%%TD_TODAY_TXT%% " + desc
+            frag = frag.replace('id="cdTitle"></div>', 'id="cdTitle">%%TD_NAME%%</div>').replace('id="dday">D-?</div>', 'id="dday">%%TD_DDAY%%</div>')
+    faqs = [f for f in P["faq"] if subs or "%%TD_" not in f["q"] + f["a"]]  # 남은 날수 FAQ는 일정이 남아 있을 때만
     sections = "".join(f'<section><h2>{esc(x["h2"])}</h2>{x["html"]}</section>' for x in P["sections"])
     if v and slug == "server-time":
         sections += srv_facts_html(lang, t, v)
     sections += variant_links(lang, slug, v["slug"] if v else None)
-    faq = "".join(f'<details><summary>{esc(f["q"])}</summary><div>{f["a"]}</div></details>' for f in P["faq"])
+    faq = "".join(f'<details><summary>{esc(f["q"])}</summary><div>{f["a"]}</div></details>' for f in faqs)
     # 본 페이지 리드 아래 바로가기 (도구 JSON links, href는 도구 경로 기준 상대)
     lead_links = "" if v or not t.get("links") else '<div class="presets variant-links lead-links">' + "".join(
         f'<a class="chip" href="{base}{x["href"]}">{esc(x["label"])}</a>' for x in t["links"]) + "</div>"
@@ -331,7 +373,7 @@ def build_tool(lang, slug, v=None):
     crumbs += (f'<a href="{base}">{esc(t["nav"])}</a> <span>›</span> {esc(v["label"])}' if v else esc(t["nav"]))
     body = (
         f'<nav class="crumbs">{crumbs}</nav>'
-        f'<h1>{esc(P["h1"])}</h1><p class="lead">{P["lead"]}</p>'
+        f'<h1>{esc(P["h1"])}</h1><p class="lead">{lead}</p>'
         f"{lead_links}"
         f"{frag}{ad_slot('afterTool')}"
         f'<article class="content">{sections}{ad_slot("inContent")}'
@@ -370,16 +412,16 @@ def build_tool(lang, slug, v=None):
         trail.append({"@type": "ListItem", "position": 3, "name": v["label"], "item": url(path)})
     ld = [
         {"@context": "https://schema.org", "@type": "WebApplication", "name": P["h1"], "url": url(path),
-         "description": P["description"], "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
+         "description": desc, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
          "inLanguage": lang, "isAccessibleForFree": True,
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}},
         {"@context": "https://schema.org", "@type": "FAQPage",
          "mainEntity": [{"@type": "Question", "name": f["q"],
-                         "acceptedAnswer": {"@type": "Answer", "text": strip_tags(f["a"])}} for f in P["faq"]]},
+                         "acceptedAnswer": {"@type": "Answer", "text": strip_tags(f["a"])}} for f in faqs]},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": trail},
     ]
     # 틀만 같고 본문이 거의 같은 하위 페이지(대학 수강신청 22곳 — 유사도 0.93~0.97)는 고유 내용을 채울 때까지 검색 제외 (11/12 애드센스 대비)
-    write_page(path, lang, "tool", P["title"], P["description"], body, alts, xdef, scripts, ld, slug, noindex=bool(v and v.get("noindex")))
+    write_page(path, lang, "tool", P["title"], desc, body, alts, xdef, scripts, ld, slug, noindex=bool(v and v.get("noindex")), subs=subs)
 
 
 def home_widget(lang):
