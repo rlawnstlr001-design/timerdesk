@@ -440,16 +440,24 @@
 "date": "2026-12-01"
 },
 "/ko/exam-countdown/": {
-"hash": "9688a5d45108",
-"date": "2026-12-02"
+"hash": "8b8be5126ca0",
+"date": "2026-12-07"
+},
+"/ko/exam-countdown/gongmuwon-9/": {
+"hash": "7347f2ccccc8",
+"date": "2026-12-07"
+},
+"/ko/exam-countdown/hanneung/": {
+"hash": "7111075053d7",
+"date": "2026-12-07"
 },
 "/ko/exam-countdown/jeongsi/": {
-"hash": "de3e0611ace9",
-"date": "2026-12-02"
+"hash": "ca539336378e",
+"date": "2026-12-07"
 },
 "/ko/exam-countdown/score/": {
-"hash": "9a687261e2a5",
-"date": "2026-12-02"
+"hash": "617200cf4c50",
+"date": "2026-12-07"
 },
 "/ko/exam-timer/": {
 "hash": "8435767deef4",
