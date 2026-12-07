@@ -13,6 +13,14 @@
   };
   // 시험별 하위 페이지(/ja/exam-countdown/takken/ 등)는 그 시험을 첫 프리셋으로 두고 저장값보다 우선한다
   var PAGE = window.TD_EXAM || null;
+  // 회차가 여러 번인 시험(토익, 12/7): 오늘 이후 첫 회차. 빌드가 매일 고르지만 페이지가 하루 늦어도 맞게 여기서도 고른다
+  if (PAGE && PAGE.dates && PAGE.dates.length) {
+    var todayKey = TD.dateKey(new Date());
+    var nx = PAGE.dates.filter(function (x) { return x.date >= todayKey; })[0] || PAGE.dates[PAGE.dates.length - 1];
+    var nd = nx.date.split("-"), wd = new Date(+nd[0], +nd[1] - 1, +nd[2]).getDay();
+    PAGE = Object.assign({}, PAGE, { date: nx.date, time: nx.time || PAGE.time || "",
+      title: PAGE.titleTpl.replace("{m}", +nd[1]).replace("{d}", +nd[2]).replace("{w}", PAGE.wd[(wd + 6) % 7]) });
+  }
   if (PAGE) {
     PRESETS.page = { date: PAGE.date, time: PAGE.time || "" };
     T.presets = Object.assign({}, T.presets, { page: PAGE.title });

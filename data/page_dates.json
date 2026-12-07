@@ -1,7 +1,7 @@
 {
 "/": {
-"hash": "66f30b7759ed",
-"date": "2026-11-30"
+"hash": "f002e245ffea",
+"date": "2026-12-07"
 },
 "/de/": {
 "hash": "6aaa81297c77",
@@ -80,32 +80,32 @@
 "date": "2026-12-01"
 },
 "/en/": {
-"hash": "66854fbb9d83",
-"date": "2026-11-30"
+"hash": "d23ad4b486fd",
+"date": "2026-12-07"
 },
 "/en/about/": {
 "hash": "21e1d38b65c2",
 "date": "2026-11-09"
 },
 "/en/age-calculator/": {
-"hash": "f16789035d87",
-"date": "2026-11-30"
+"hash": "33b672c0d711",
+"date": "2026-12-07"
 },
 "/en/contact/": {
 "hash": "c4ecb332ba5e",
 "date": "2026-11-09"
 },
 "/en/dday-calculator/": {
-"hash": "33c956cfe2a5",
-"date": "2026-11-30"
+"hash": "5a0d5b4176df",
+"date": "2026-12-07"
 },
 "/en/exam-countdown/": {
-"hash": "811534613796",
-"date": "2026-11-30"
+"hash": "eae1a599f48f",
+"date": "2026-12-07"
 },
 "/en/exam-timer/": {
-"hash": "58df81add2f7",
-"date": "2026-11-30"
+"hash": "c3169ac3d3f0",
+"date": "2026-12-07"
 },
 "/en/guides/": {
 "hash": "0c8ec7b342f3",
@@ -119,21 +119,25 @@
 "hash": "bf694e67d797",
 "date": "2026-11-30"
 },
+"/en/new-year-countdown/": {
+"hash": "d4d445699493",
+"date": "2026-12-07"
+},
 "/en/pomodoro-timer/": {
-"hash": "d52f6c61cc66",
-"date": "2026-11-30"
+"hash": "9f45dd4454c5",
+"date": "2026-12-07"
 },
 "/en/privacy/": {
 "hash": "640bac13963e",
 "date": "2026-11-09"
 },
 "/en/study-stopwatch/": {
-"hash": "5cc4b4acb6d1",
-"date": "2026-11-30"
+"hash": "693e6d69bd08",
+"date": "2026-12-07"
 },
 "/en/visual-timer/": {
-"hash": "d7c49d2992eb",
-"date": "2026-11-30"
+"hash": "3ee1313149e5",
+"date": "2026-12-07"
 },
 "/es/": {
 "hash": "c7a4098476e4",
@@ -216,172 +220,176 @@
 "date": "2026-12-01"
 },
 "/ja/": {
-"hash": "156672e5e927",
-"date": "2026-12-01"
+"hash": "36f1c945dafd",
+"date": "2026-12-07"
 },
 "/ja/about/": {
 "hash": "0b405bece1b0",
 "date": "2026-11-09"
 },
 "/ja/age-calculator/": {
-"hash": "2c03687c428c",
-"date": "2026-12-01"
+"hash": "06adcdad85ab",
+"date": "2026-12-07"
 },
 "/ja/contact/": {
 "hash": "52f2450dd792",
 "date": "2026-11-09"
 },
 "/ja/dday-calculator/": {
-"hash": "6b90c3baaa72",
-"date": "2026-12-01"
+"hash": "50d8a888ca15",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/": {
-"hash": "7ddba2339ab5",
+"hash": "a44e077193a3",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/aichi-kouritsu/": {
-"hash": "f8a83475d4c8",
+"hash": "a3af3073aae0",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/aichi-shiritsu/": {
-"hash": "b16a5b21e7d7",
+"hash": "065e7be0eb2f",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/boki/": {
-"hash": "fb103ba10259",
+"hash": "f6b6cf111458",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/chiba-kouritsu/": {
-"hash": "db4e79982e2c",
+"hash": "f9504ea5a53b",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/chiba-shiritsu/": {
-"hash": "cd09d8986baf",
+"hash": "aa6d31920ead",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/chugaku-juken/": {
-"hash": "004313eb1d4e",
+"hash": "973d31b8a072",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/eiken/": {
-"hash": "68be2394c2f3",
+"hash": "81cbbec8ca87",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/fukuoka-kouritsu/": {
-"hash": "db58055a1361",
+"hash": "e167eb0d66ee",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/gifu-kouritsu/": {
-"hash": "a852fcb5ba2a",
+"hash": "b7fc2ef11c74",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/gunma-kouritsu/": {
-"hash": "0993dafb2429",
+"hash": "5bcc2d2c63ea",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/hiroshima-kouritsu/": {
-"hash": "6b99d5011e47",
+"hash": "2a4fabd79c02",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/hokkaido-kouritsu/": {
-"hash": "c3adccd1472f",
+"hash": "4ea2bf04223d",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/hyogo-kouritsu/": {
-"hash": "30c264016fb6",
+"hash": "7bf55ea1e57d",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/ibaraki-kouritsu/": {
-"hash": "46f78aa6d357",
+"hash": "1302df240b7e",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/kanagawa-kouritsu/": {
-"hash": "9cb3f7d3ad82",
+"hash": "7898e4a971d2",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/kanagawa-shiritsu/": {
-"hash": "f8545386ea0f",
+"hash": "7daf2e53073d",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/kansai-chugaku/": {
+"hash": "6630ffa5ba43",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/kansai-shiritsu/": {
-"hash": "8c968cca85f9",
+"hash": "ea0b31504f7a",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/kokkouritsu/": {
-"hash": "82311b60958c",
+"hash": "6427e547d0ea",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/kouritsu/": {
-"hash": "29f70d903f3a",
+"hash": "0eeac2a88ce9",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/kumamoto-kouritsu/": {
-"hash": "17c3e3b99f4b",
+"hash": "aec7015db455",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/kyoto-kouritsu/": {
-"hash": "7dafb2736679",
+"hash": "e7138c151978",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/mie-kouritsu/": {
-"hash": "0b11d08dd0fa",
+"hash": "f8bc3f33d53c",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/miyagi-kouritsu/": {
-"hash": "c4dac0851360",
+"hash": "8ec8bc5e92de",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/nagano-kouritsu/": {
-"hash": "bf3e15c60e31",
+"hash": "d019b1ed4730",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/niigata-kouritsu/": {
-"hash": "1a43ca77fd19",
+"hash": "bc8568a0ff9c",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/okayama-kouritsu/": {
-"hash": "c8f47584b77f",
+"hash": "eaada461fdef",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/osaka-kouritsu/": {
-"hash": "accb968fb987",
+"hash": "93e5ee0ec132",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/saitama-kouritsu/": {
-"hash": "c471fa6b089e",
+"hash": "acc2f6850d1c",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/saitama-shiritsu/": {
-"hash": "03b5dac2459d",
+"hash": "31c34b2b4683",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/shiritsu/": {
-"hash": "30d14c9da764",
+"hash": "8c241b6349ff",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/shizuoka-kouritsu/": {
-"hash": "26c004a55256",
+"hash": "46cb2eff2172",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/takken/": {
-"hash": "a5b85e82faf0",
+"hash": "3529c165f591",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/tochigi-kouritsu/": {
-"hash": "6de0099c4b46",
+"hash": "2b270b7a9029",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/tokyo-shiritsu/": {
-"hash": "3b9c6faa8e97",
+"hash": "928e47e458ab",
 "date": "2026-12-07"
 },
 "/ja/exam-countdown/toritsu/": {
-"hash": "61a040d432b5",
+"hash": "00e376d8b933",
 "date": "2026-12-07"
 },
 "/ja/exam-timer/": {
-"hash": "dba80186d787",
-"date": "2026-12-01"
+"hash": "98d4542a1cf8",
+"date": "2026-12-07"
 },
 "/ja/guides/": {
 "hash": "505606f0ca1f",
@@ -403,65 +411,73 @@
 "hash": "5f05e3b2b981",
 "date": "2026-12-01"
 },
+"/ja/new-year-countdown/": {
+"hash": "caefe4354923",
+"date": "2026-12-07"
+},
 "/ja/pomodoro-timer/": {
-"hash": "db3b09555d48",
-"date": "2026-12-01"
+"hash": "327afab776e6",
+"date": "2026-12-07"
 },
 "/ja/privacy/": {
 "hash": "709e165bc8f0",
 "date": "2026-11-09"
 },
 "/ja/study-stopwatch/": {
-"hash": "dbd16bf111a6",
-"date": "2026-12-01"
+"hash": "4657d3abed9e",
+"date": "2026-12-07"
 },
 "/ja/visual-timer/": {
-"hash": "e013f56a9365",
-"date": "2026-12-01"
+"hash": "f45f916c187d",
+"date": "2026-12-07"
 },
 "/ko/": {
-"hash": "02e0e79a0593",
-"date": "2026-12-01"
+"hash": "e662d3b423f5",
+"date": "2026-12-07"
 },
 "/ko/about/": {
 "hash": "ac1ab8987614",
 "date": "2026-11-09"
 },
 "/ko/age-calculator/": {
-"hash": "8dc81ae95601",
-"date": "2026-12-01"
+"hash": "0709d16d3744",
+"date": "2026-12-07"
 },
 "/ko/contact/": {
 "hash": "6be788851272",
 "date": "2026-11-09"
 },
 "/ko/dday-calculator/": {
-"hash": "65c33e0504cb",
-"date": "2026-12-01"
+"hash": "ab4ab9bdf395",
+"date": "2026-12-07"
 },
 "/ko/exam-countdown/": {
-"hash": "8b8be5126ca0",
+"hash": "65aa1b38a589",
 "date": "2026-12-07"
 },
 "/ko/exam-countdown/gongmuwon-9/": {
-"hash": "7347f2ccccc8",
+"hash": "9efbfdfad65c",
 "date": "2026-12-07"
 },
 "/ko/exam-countdown/hanneung/": {
-"hash": "7111075053d7",
+"hash": "3ebdaab8a7b5",
 "date": "2026-12-07"
 },
 "/ko/exam-countdown/jeongsi/": {
-"hash": "ca539336378e",
+"hash": "ccf4f4c54a1f",
 "date": "2026-12-07"
 },
 "/ko/exam-countdown/score/": {
-"hash": "617200cf4c50",
+"hash": "38c62b18ca68",
+"date": "2026-12-07"
+},
+"/ko/exam-countdown/toeic/": {
+"hash": "22609b070b8a",
 "date": "2026-12-07"
 },
 "/ko/exam-timer/": {
-"hash": "8435767deef4",
-"date": "2026-12-01"
+"hash": "e26099b3bd87",
+"date": "2026-12-07"
 },
 "/ko/guides/": {
 "hash": "5c2ed0a6e4a4",
@@ -508,163 +524,167 @@
 "date": "2026-11-09"
 },
 "/ko/holiday-pay-calculator/": {
-"hash": "a824f5ebe8ca",
-"date": "2026-12-01"
+"hash": "dce4548847d4",
+"date": "2026-12-07"
+},
+"/ko/new-year-countdown/": {
+"hash": "0f476037df6e",
+"date": "2026-12-07"
 },
 "/ko/pomodoro-timer/": {
-"hash": "181194e83bb6",
-"date": "2026-12-01"
+"hash": "f0542acfc43e",
+"date": "2026-12-07"
 },
 "/ko/privacy/": {
 "hash": "a797db95f8cb",
 "date": "2026-11-09"
 },
 "/ko/salary-calculator/": {
-"hash": "cef2a28c6067",
-"date": "2026-12-01"
+"hash": "da8e28faa1af",
+"date": "2026-12-07"
 },
 "/ko/server-time/": {
-"hash": "4a8321a179b6",
-"date": "2026-12-01"
+"hash": "cf8c1f52451a",
+"date": "2026-12-07"
 },
 "/ko/server-time/ajou/": {
-"hash": "3053a44b3793",
+"hash": "82b4f72aeda8",
 "date": "2026-12-07"
 },
 "/ko/server-time/cau/": {
-"hash": "4cbe379310c5",
+"hash": "34cbcc8ee977",
 "date": "2026-12-07"
 },
 "/ko/server-time/cnu/": {
-"hash": "3e2a3660a67f",
+"hash": "ce9cbb260bba",
 "date": "2026-12-07"
 },
 "/ko/server-time/coupang/": {
-"hash": "96a5dd45ca6a",
-"date": "2026-12-02"
+"hash": "0d9a32f75452",
+"date": "2026-12-07"
 },
 "/ko/server-time/dankook/": {
-"hash": "7aa32cfe5e6e",
-"date": "2026-12-01"
+"hash": "7ccaab9beb50",
+"date": "2026-12-07"
 },
 "/ko/server-time/ewha/": {
-"hash": "33727360d4f1",
+"hash": "4ed0a7d91625",
 "date": "2026-12-07"
 },
 "/ko/server-time/gachon/": {
-"hash": "af47f74e7b51",
-"date": "2026-12-01"
+"hash": "9562653359fd",
+"date": "2026-12-07"
 },
 "/ko/server-time/hanyang/": {
-"hash": "34d5fecbbf50",
-"date": "2026-12-01"
+"hash": "43cccdb3ee23",
+"date": "2026-12-07"
 },
 "/ko/server-time/inha/": {
-"hash": "f7ecc288988e",
-"date": "2026-12-01"
+"hash": "297daf4d4ae7",
+"date": "2026-12-07"
 },
 "/ko/server-time/interpark/": {
-"hash": "8884e79d1e02",
-"date": "2026-12-01"
+"hash": "fcfa7a24285e",
+"date": "2026-12-07"
 },
 "/ko/server-time/inu/": {
-"hash": "1bd56f6bfc0f",
-"date": "2026-12-01"
+"hash": "b14f584966f4",
+"date": "2026-12-07"
 },
 "/ko/server-time/jnu/": {
-"hash": "a1a6ec5aa385",
+"hash": "27a16339707f",
 "date": "2026-12-07"
 },
 "/ko/server-time/khu/": {
-"hash": "eb543d8975e9",
+"hash": "773793b6877e",
 "date": "2026-12-07"
 },
 "/ko/server-time/knu/": {
-"hash": "a6ec287aeb6e",
-"date": "2026-12-01"
+"hash": "4f66fe3ab810",
+"date": "2026-12-07"
 },
 "/ko/server-time/konkuk/": {
-"hash": "abfb6d407778",
+"hash": "e5b17a1a613d",
 "date": "2026-12-07"
 },
 "/ko/server-time/kookmin/": {
-"hash": "bb9dd5d534ca",
+"hash": "b5371c7868be",
 "date": "2026-12-07"
 },
 "/ko/server-time/korail/": {
-"hash": "d9718a367d57",
-"date": "2026-12-01"
+"hash": "f0b0ee6f8d2e",
+"date": "2026-12-07"
 },
 "/ko/server-time/korea-univ/": {
-"hash": "77e9cb9bfa37",
+"hash": "33507482e719",
 "date": "2026-12-07"
 },
 "/ko/server-time/kw/": {
-"hash": "eee1c2c974d2",
+"hash": "8e67a035e0c9",
 "date": "2026-12-07"
 },
 "/ko/server-time/melon/": {
-"hash": "18dff96cf6b5",
-"date": "2026-12-01"
+"hash": "1dd76499ca06",
+"date": "2026-12-07"
 },
 "/ko/server-time/naver/": {
-"hash": "10aaabfbd41e",
-"date": "2026-12-01"
+"hash": "e83ed8c7ef5e",
+"date": "2026-12-07"
 },
 "/ko/server-time/pusan/": {
-"hash": "fd2c3fb1ab64",
+"hash": "e8c2b294cbdd",
 "date": "2026-12-07"
 },
 "/ko/server-time/skku/": {
-"hash": "c0f4df530475",
+"hash": "debf688c3823",
 "date": "2026-12-07"
 },
 "/ko/server-time/snu/": {
-"hash": "769396184364",
+"hash": "2fa97bcb9581",
 "date": "2026-12-07"
 },
 "/ko/server-time/sookmyung/": {
-"hash": "ec2284b8c5b7",
-"date": "2026-12-01"
+"hash": "0a4c0d081a40",
+"date": "2026-12-07"
 },
 "/ko/server-time/srt/": {
-"hash": "b113615b94e3",
-"date": "2026-12-01"
+"hash": "5b59da75ad21",
+"date": "2026-12-07"
 },
 "/ko/server-time/sugang/": {
-"hash": "6ef85300ee97",
+"hash": "732108d16b33",
 "date": "2026-12-07"
 },
 "/ko/server-time/ticketlink/": {
-"hash": "339851dca131",
-"date": "2026-12-01"
+"hash": "db1caec144c4",
+"date": "2026-12-07"
 },
 "/ko/server-time/uos/": {
-"hash": "4de077122f7d",
+"hash": "a78b4d654432",
 "date": "2026-12-07"
 },
 "/ko/server-time/yes24/": {
-"hash": "ddd573488277",
-"date": "2026-12-01"
+"hash": "645419476b25",
+"date": "2026-12-07"
 },
 "/ko/server-time/yonsei/": {
-"hash": "4435004dc8a1",
+"hash": "0e30f0b4c45a",
 "date": "2026-12-07"
 },
 "/ko/severance-calculator/": {
-"hash": "67a5be89132e",
-"date": "2026-12-01"
+"hash": "3d02416dab57",
+"date": "2026-12-07"
 },
 "/ko/study-stopwatch/": {
-"hash": "3aae3565068a",
-"date": "2026-12-01"
+"hash": "b277a41d4e41",
+"date": "2026-12-07"
 },
 "/ko/unemployment-calculator/": {
-"hash": "9e353214767d",
-"date": "2026-12-01"
+"hash": "5f2451f6b83b",
+"date": "2026-12-07"
 },
 "/ko/visual-timer/": {
-"hash": "f769320164b8",
-"date": "2026-12-01"
+"hash": "0aea5ab04ea0",
+"date": "2026-12-07"
 }
 }

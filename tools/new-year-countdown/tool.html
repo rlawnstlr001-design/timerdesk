@@ -1,0 +1,25 @@
+<div class="tool countdown ny" id="tool">
+  <div class="tool-bar">
+    <button class="btn ghost small" id="nySound" type="button" aria-pressed="false">{{t.soundOff}}</button>
+    <button class="icon-btn" id="fsBtn" title="{{ui.fullscreen}} (F)" aria-label="{{ui.fullscreen}}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+
+  <div class="cd-view">
+    <div class="cd-title" id="cdTitle"></div>
+    <div class="cd-dday" id="dday">D-?</div>
+    <div class="cd-grid" role="timer" aria-live="off">
+      <div><b id="cdD">-</b><small>{{t.days}}</small></div>
+      <div><b id="cdH">--</b><small>{{t.hours}}</small></div>
+      <div><b id="cdM">--</b><small>{{t.minutes}}</small></div>
+      <div><b id="cdS">--</b><small>{{t.seconds}}</small></div>
+    </div>
+    <div class="cd-target" id="cdTarget"></div>
+    <p class="hint center" id="nySync">{{t.syncing}}</p>
+  </div>
+  <canvas class="ny-fx" id="nyFx" aria-hidden="true"></canvas>
+
+  <div class="ny-world">
+    <h3>{{t.worldH}}</h3>
+    <div class="table-scroll"><table><thead><tr><th>{{t.colCity}}</th><th>{{t.colLocal}}</th><th>{{t.colLeft}}</th></tr></thead><tbody id="nyWorld"></tbody></table></div>
+  </div>
+</div>

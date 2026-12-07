@@ -264,6 +264,31 @@ def exam_table(t, v, base):
     return html, subs, upcoming
 
 
+def local_today(t):
+    T = t.get("today") or {}
+    return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=T.get("utc", 9)))).date()
+
+
+def next_round(t, exam, name=None):
+    """회차가 여러 번인 시험(12/7 토익 — exam.dates): 오늘 이후 첫 회차를 exam.date로. 제목의 {m}/{d}/{w}도 그 회차로.
+    예약 빌드가 매일 돌아서 시험이 지나면 다음 회차로 넘어가고, JS도 같은 목록에서 고른다(페이지가 하루 늦어도 맞게)."""
+    now, wd = local_today(t), t["today"]["wd"]
+    ds = exam["dates"]
+    x = next((x for x in ds if datetime.date.fromisoformat(x["date"]) >= now), ds[-1])
+    d = datetime.date.fromisoformat(x["date"])
+    f = lambda s: s.format(m=d.month, d=d.day, w=wd[d.weekday()])
+    out = dict(exam, date=x["date"], time=x.get("time", exam.get("time", "")), title=f(exam["titleTpl"]), wd=list(wd))
+    return out, (f(name) if name else out["title"])
+
+
+def new_year_vars(t):
+    """새해 카운트다운(12/7): 본문의 %%Y%%(다가오는 해)·%%PY%%(지금 해)·%%WD%%(그해 1월 1일 요일)를 빌드 날 기준으로.
+    1월 1일 당일은 그해가 '새해'(축하 문구), 1월 2일부터 다음 해를 센다."""
+    now = local_today(t)
+    y = now.year if (now.month, now.day) == (1, 1) else now.year + 1
+    return {"%%Y%%": str(y), "%%PY%%": str(y - 1), "%%WD%%": t["today"]["wd"][datetime.date(y, 1, 1).weekday()]}, y
+
+
 def write_page(path, lang, kind, title, description, body, alts, xdef, scripts="", ld=None, current=None, noindex=False, subs=None):
     S = L[lang]
     # 수정일 줄을 넣기 전 본문으로 판단. 매일 바뀌는 값(subs)은 자리표시자 상태로 해시해 수정일이 매일 바뀌지 않게 한다
@@ -376,17 +401,29 @@ def build_tool(lang, slug, v=None):
     cheer = cheer_cfg(lang, slug, v)
     if cheer:
         frag += '<p class="cheer" id="tdCheer" data-nosnippet hidden></p>'
+    ny_year = None
+    if slug == "new-year-countdown":  # 연도·요일 자리표시자 → 빌드 날 기준 (해마다 손대지 않게)
+        yv, ny_year = new_year_vars(t)
+        s = json.dumps({k: P[k] for k in ("title", "description", "h1", "lead", "sections", "faq")}, ensure_ascii=False)
+        for k2, v2 in yv.items():
+            s = s.replace(k2, v2)
+        P = dict(P, **json.loads(s))
     lead, desc, subs = P["lead"], P["description"], None
     sec_list, tsubs, exam = P["sections"], {}, (v or {}).get("exam")
+    exam_name = (v or {}).get("todayName")
+    if exam and exam.get("dates"):  # 회차 여러 번(토익): 오늘 이후 첫 회차
+        exam, exam_name = next_round(t, exam, exam_name)
     if v and v.get("table"):  # 한눈표 허브: 표 + 가장 가까운 일정 3개를 리드에, 위 카운트다운은 가장 가까운 일정
         thtml, tsubs, upcoming = exam_table(t, v, base)
         sec_list = [dict(x, html=x["html"].replace("%%TD_TABLE%%", thtml)) for x in sec_list]
         exam = upcoming[0]["exam"] if upcoming else None
-    if slug == "exam-countdown":  # 오늘 기준 남은 날수를 리드·설명·D-표시에 (today_count)
-        if v and v.get("table"):
+    if slug in ("exam-countdown", "new-year-countdown"):  # 오늘 기준 남은 날수를 리드·설명·D-표시에 (today_count)
+        if ny_year:
+            targets = [{"name": t["today"]["name"].replace("%%Y%%", str(ny_year)), "date": f"{ny_year}-01-01"}]
+        elif v and v.get("table"):
             targets = [{"name": x.get("todayName") or x["exam"]["title"], "date": x["exam"]["date"]} for x in upcoming[:3]]
         else:
-            targets = ([{"name": v.get("todayName") or v["exam"]["title"], "date": v["exam"].get("date")}] if v.get("exam") else []) if v else t.get("todayTargets", [])
+            targets = ([{"name": exam_name or exam["title"], "date": exam.get("date")}] if exam else []) if v else t.get("todayTargets", [])
         subs = today_count(t, targets)
         if tsubs:
             subs = {**(subs or {}), **tsubs}
@@ -421,6 +458,8 @@ def build_tool(lang, slug, v=None):
     extra = ""
     if slug == "exam-countdown" and exam:
         extra += "window.TD_EXAM=" + json.dumps(exam, ensure_ascii=False) + ";"
+    if slug == "new-year-countdown":  # 표준시 보정 (서버시간 도구와 같은 중계 서버)
+        extra += f"window.TD_TIME_API={json.dumps(SITE.get('timeApi', ''))};"
     if slug == "server-time":
         extra += f"window.TD_TIME_API={json.dumps(SITE.get('timeApi', ''))};"
         vs = t.get("variants", [])

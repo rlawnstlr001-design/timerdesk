@@ -469,3 +469,20 @@ html:lang(ko) body { word-break: keep-all; overflow-wrap: break-word; }
 }
 
 .page-updated { margin: 28px 0 0; text-align: center; color: var(--muted); font-size: 13px; }
+
+/* 새해 카운트다운 (12/7) */
+.ny { position: relative; overflow: hidden; }
+.ny .cd-view, .ny .ny-world { position: relative; z-index: 1; }
+.ny-fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+.ny.final .cd-dday { font-size: clamp(110px, 32vw, 240px); color: var(--danger); }
+.ny.celebrate .cd-dday { font-size: clamp(56px, 15vw, 120px); }
+.ny #nySound[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.ny-world { margin-top: 20px; }
+.ny-world h3 { font-size: 16px; margin: 0 0 8px; }
+.ny-world th small { color: var(--muted); font-weight: 400; font-size: 12px; }
+.ny-world td.done { color: var(--muted); }
+.ny-world tr.here th { color: var(--accent); }
+.ny-world td strong { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.ny-world td, .ny-world thead th { white-space: nowrap; }
+.countdown.ny:fullscreen .ny-world, .countdown.ny.pseudo-fs .ny-world, .countdown.ny:fullscreen #nySync, .countdown.ny.pseudo-fs #nySync { display: none; }
+.countdown.ny.final:fullscreen .cd-dday, .countdown.ny.final.pseudo-fs .cd-dday { font-size: min(55vh, 40vw); }
