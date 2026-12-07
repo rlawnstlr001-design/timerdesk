@@ -236,76 +236,148 @@
 "date": "2026-12-01"
 },
 "/ja/exam-countdown/": {
-"hash": "64569d5833dd",
-"date": "2026-12-02"
+"hash": "7ddba2339ab5",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/aichi-kouritsu/": {
-"hash": "56769580039a",
-"date": "2026-12-02"
+"hash": "f8a83475d4c8",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/aichi-shiritsu/": {
+"hash": "b16a5b21e7d7",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/boki/": {
-"hash": "6cbf03fbd6fd",
-"date": "2026-12-02"
+"hash": "fb103ba10259",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/chiba-kouritsu/": {
-"hash": "0f4849ca5a3a",
-"date": "2026-12-02"
+"hash": "db4e79982e2c",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/chiba-shiritsu/": {
+"hash": "cd09d8986baf",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/chugaku-juken/": {
-"hash": "9ed60fd1b284",
-"date": "2026-12-02"
+"hash": "004313eb1d4e",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/eiken/": {
-"hash": "ee331862f885",
-"date": "2026-12-02"
+"hash": "68be2394c2f3",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/fukuoka-kouritsu/": {
-"hash": "903273ee9054",
-"date": "2026-12-02"
+"hash": "db58055a1361",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/gifu-kouritsu/": {
+"hash": "a852fcb5ba2a",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/gunma-kouritsu/": {
+"hash": "0993dafb2429",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/hiroshima-kouritsu/": {
-"hash": "21c44900ada3",
-"date": "2026-12-02"
+"hash": "6b99d5011e47",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/hokkaido-kouritsu/": {
-"hash": "2a26772bd649",
-"date": "2026-12-02"
+"hash": "c3adccd1472f",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/hyogo-kouritsu/": {
-"hash": "f8432634739b",
-"date": "2026-12-02"
+"hash": "30c264016fb6",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/ibaraki-kouritsu/": {
+"hash": "46f78aa6d357",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/kanagawa-kouritsu/": {
-"hash": "43e7e3ff4d17",
-"date": "2026-12-02"
+"hash": "9cb3f7d3ad82",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/kanagawa-shiritsu/": {
+"hash": "f8545386ea0f",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/kansai-shiritsu/": {
+"hash": "8c968cca85f9",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/kokkouritsu/": {
-"hash": "efe09b815b5d",
-"date": "2026-12-02"
+"hash": "82311b60958c",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/kouritsu/": {
+"hash": "29f70d903f3a",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/kumamoto-kouritsu/": {
+"hash": "17c3e3b99f4b",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/kyoto-kouritsu/": {
-"hash": "e9c8c2a9b609",
-"date": "2026-12-02"
+"hash": "7dafb2736679",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/mie-kouritsu/": {
+"hash": "0b11d08dd0fa",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/miyagi-kouritsu/": {
+"hash": "c4dac0851360",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/nagano-kouritsu/": {
+"hash": "bf3e15c60e31",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/niigata-kouritsu/": {
+"hash": "1a43ca77fd19",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/okayama-kouritsu/": {
+"hash": "c8f47584b77f",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/osaka-kouritsu/": {
-"hash": "4795091ff77e",
-"date": "2026-12-02"
+"hash": "accb968fb987",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/saitama-kouritsu/": {
-"hash": "d60618dc6dcb",
-"date": "2026-12-02"
+"hash": "c471fa6b089e",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/saitama-shiritsu/": {
+"hash": "03b5dac2459d",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/shiritsu/": {
+"hash": "30d14c9da764",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/shizuoka-kouritsu/": {
-"hash": "6222ad285346",
-"date": "2026-12-02"
+"hash": "26c004a55256",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/takken/": {
-"hash": "34194d5f7d82",
-"date": "2026-12-02"
+"hash": "a5b85e82faf0",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/tochigi-kouritsu/": {
+"hash": "6de0099c4b46",
+"date": "2026-12-07"
+},
+"/ja/exam-countdown/tokyo-shiritsu/": {
+"hash": "3b9c6faa8e97",
+"date": "2026-12-07"
 },
 "/ja/exam-countdown/toritsu/": {
-"hash": "f3554f72e8f3",
-"date": "2026-12-02"
+"hash": "61a040d432b5",
+"date": "2026-12-07"
 },
 "/ja/exam-timer/": {
 "hash": "dba80186d787",

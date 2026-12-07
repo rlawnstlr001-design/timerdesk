@@ -240,6 +240,30 @@ def today_count(t, targets):
             "%%TD_DDAY%%": "D-DAY" if first[1] == 0 else f"D-{first[1]}", "%%TD_NAME%%": esc(first[0])}
 
 
+def exam_table(t, v, base):
+    """하위 페이지 묶음 한눈표 (12/7 — 「公立高校入試まであと何日」처럼 현 이름 없는 검색어를 받는 허브, 하위 페이지 JSON의 table).
+    표의 남은 날수는 %%TD_LEFT_slug%% 자리표시자 → today_count처럼 매일 예약 빌드가 바꾼다. (표 html, subs, 남은 행) 반환"""
+    tb, T = v["table"], t["today"]
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=T.get("utc", 9)))).date()
+    rows = sorted((x for x in t["variants"] if x is not v and x.get("exam", {}).get("date")
+                   and (x["slug"].endswith(tb["suffix"]) or x["slug"] in tb.get("extra", []))),
+                  key=lambda x: (x["exam"]["date"], x["label"]))
+    subs, trs, upcoming = {}, "", []
+    for x in rows:
+        d = datetime.date.fromisoformat(x["exam"]["date"])
+        n, key = (d - now).days, f"%%TD_LEFT_{x['slug']}%%"
+        subs[key] = tb["passed"] if n < 0 else tb["dayof"] if n == 0 else tb["left"].format(n=n)
+        if n >= 0:
+            upcoming.append(x)
+        m = re.search(r"入試（(.+)）$", x["exam"]["title"])  # 「広島県公立高校入試（一次選抜）」 → 一次選抜, 「…入試（後期（一般）選抜）」 → 後期（一般）選抜
+        name = x.get("tableLabel") or x["label"].replace(tb.get("strip", "\0"), "").strip()  # 표에선 「千葉県」만 (모바일 폭)
+        trs += (f'<tr><th><a href="{base}{x["slug"]}/">{esc(name)}</a></th><td>{esc(m.group(1) if m else "")}</td>'
+                f'<td>{tb["date"].format(y=d.year, m=d.month, d=d.day, w=T["wd"][d.weekday()])}</td><td><strong>{key}</strong></td></tr>')
+    head = "".join(f"<th>{esc(c)}</th>" for c in tb["cols"])
+    html = f"<div class='table-scroll'><table><thead><tr>{head}</tr></thead><tbody>{trs}</tbody></table></div>"
+    return html, subs, upcoming
+
+
 def write_page(path, lang, kind, title, description, body, alts, xdef, scripts="", ld=None, current=None, noindex=False, subs=None):
     S = L[lang]
     # 수정일 줄을 넣기 전 본문으로 판단. 매일 바뀌는 값(subs)은 자리표시자 상태로 해시해 수정일이 매일 바뀌지 않게 한다
@@ -353,15 +377,25 @@ def build_tool(lang, slug, v=None):
     if cheer:
         frag += '<p class="cheer" id="tdCheer" data-nosnippet hidden></p>'
     lead, desc, subs = P["lead"], P["description"], None
+    sec_list, tsubs, exam = P["sections"], {}, (v or {}).get("exam")
+    if v and v.get("table"):  # 한눈표 허브: 표 + 가장 가까운 일정 3개를 리드에, 위 카운트다운은 가장 가까운 일정
+        thtml, tsubs, upcoming = exam_table(t, v, base)
+        sec_list = [dict(x, html=x["html"].replace("%%TD_TABLE%%", thtml)) for x in sec_list]
+        exam = upcoming[0]["exam"] if upcoming else None
     if slug == "exam-countdown":  # 오늘 기준 남은 날수를 리드·설명·D-표시에 (today_count)
-        targets = ([{"name": v.get("todayName") or v["exam"]["title"], "date": v["exam"].get("date")}] if v.get("exam") else []) if v else t.get("todayTargets", [])
+        if v and v.get("table"):
+            targets = [{"name": x.get("todayName") or x["exam"]["title"], "date": x["exam"]["date"]} for x in upcoming[:3]]
+        else:
+            targets = ([{"name": v.get("todayName") or v["exam"]["title"], "date": v["exam"].get("date")}] if v.get("exam") else []) if v else t.get("todayTargets", [])
         subs = today_count(t, targets)
-        if subs:
+        if tsubs:
+            subs = {**(subs or {}), **tsubs}
+        if subs and "%%TD_TODAY%%" in subs:
             lead = '<span class="today-count">%%TD_TODAY%%</span> ' + lead
             desc = "%%TD_TODAY_TXT%% " + desc
             frag = frag.replace('id="cdTitle"></div>', 'id="cdTitle">%%TD_NAME%%</div>').replace('id="dday">D-?</div>', 'id="dday">%%TD_DDAY%%</div>')
-    faqs = [f for f in P["faq"] if subs or "%%TD_" not in f["q"] + f["a"]]  # 남은 날수 FAQ는 일정이 남아 있을 때만
-    sections = "".join(f'<section><h2>{esc(x["h2"])}</h2>{x["html"]}</section>' for x in P["sections"])
+    faqs = [f for f in P["faq"] if (subs and "%%TD_TODAY%%" in subs) or "%%TD_" not in f["q"] + f["a"]]  # 남은 날수 FAQ는 일정이 남아 있을 때만
+    sections = "".join(f'<section><h2>{esc(x["h2"])}</h2>{x["html"]}</section>' for x in sec_list)
     if v and slug == "server-time":
         sections += srv_facts_html(lang, t, v)
     sections += variant_links(lang, slug, v["slug"] if v else None)
@@ -385,8 +419,8 @@ def build_tool(lang, slug, v=None):
     if cheer:
         i18n["cheer"] = cheer
     extra = ""
-    if slug == "exam-countdown" and v and v.get("exam"):
-        extra += "window.TD_EXAM=" + json.dumps(v["exam"], ensure_ascii=False) + ";"
+    if slug == "exam-countdown" and exam:
+        extra += "window.TD_EXAM=" + json.dumps(exam, ensure_ascii=False) + ";"
     if slug == "server-time":
         extra += f"window.TD_TIME_API={json.dumps(SITE.get('timeApi', ''))};"
         vs = t.get("variants", [])
