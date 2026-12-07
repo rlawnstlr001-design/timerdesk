@@ -19,7 +19,7 @@
     var nx = PAGE.dates.filter(function (x) { return x.date >= todayKey; })[0] || PAGE.dates[PAGE.dates.length - 1];
     var nd = nx.date.split("-"), wd = new Date(+nd[0], +nd[1] - 1, +nd[2]).getDay();
     PAGE = Object.assign({}, PAGE, { date: nx.date, time: nx.time || PAGE.time || "",
-      title: PAGE.titleTpl.replace("{m}", +nd[1]).replace("{d}", +nd[2]).replace("{w}", PAGE.wd[(wd + 6) % 7]) });
+      title: PAGE.titleTpl.replace("{t}", nx.title || "").replace("{m}", +nd[1]).replace("{d}", +nd[2]).replace("{w}", PAGE.wd[(wd + 6) % 7]) });
   }
   if (PAGE) {
     PRESETS.page = { date: PAGE.date, time: PAGE.time || "" };

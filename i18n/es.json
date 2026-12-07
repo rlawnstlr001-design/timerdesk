@@ -673,6 +673,124 @@
         }
       ]
     },
+    "new-year-countdown": {
+      "nav": "Cuenta atrás Año Nuevo",
+      "icon": "🎆",
+      "group": "timer",
+      "card": "Cuánto falta para la medianoche del 1 de enero, con la hora sincronizada",
+      "title": "Cuenta regresiva Año Nuevo %%Y%% – Cuenta atrás hasta las campanadas (hora sincronizada)",
+      "description": "Cuenta atrás gratuita para Año Nuevo %%Y%%: días, horas, minutos y segundos hasta la medianoche del 1 de enero, corregidos con un servidor de hora oficial. Segundos en grande en el último minuto, campana a medianoche y la hora de Año Nuevo en las grandes ciudades.",
+      "h1": "Cuenta atrás Año Nuevo %%Y%% – ¿Cuánto falta para las campanadas?",
+      "lead": "Muestra al segundo cuánto falta para la medianoche del 1 de enero de %%Y%%. El reloj del móvil o del ordenador puede desviarse unos segundos, así que esta página mide la diferencia con un servidor de hora oficial y la corrige.",
+      "ui": {
+        "title": "Para {y}",
+        "happyTitle": "Año Nuevo {y}",
+        "happyMsg": "¡Feliz Año Nuevo!",
+        "days": "días",
+        "hours": "horas",
+        "minutes": "min",
+        "seconds": "seg",
+        "soundOff": "🔕 Campana a medianoche: no",
+        "soundOn": "🔔 Campana a medianoche: sí",
+        "syncing": "Sincronizando con la hora oficial…",
+        "synced": "Sincronizado con la hora oficial (tu reloj se desviaba {s} s)",
+        "syncFail": "No se pudo conectar con el servidor de hora: se usa el reloj de este dispositivo",
+        "worldH": "Cuándo llega el Año Nuevo a las grandes ciudades",
+        "colCity": "Ciudad",
+        "colLocal": "En tu hora",
+        "colLeft": "Falta",
+        "celebrated": "Ya es Año Nuevo",
+        "dh": "{d} d {h} h",
+        "cities": {
+          "kiritimati": "Kiritimati (Kiribati)",
+          "auckland": "Auckland",
+          "sydney": "Sídney",
+          "seoul": "Seúl",
+          "tokyo": "Tokio",
+          "beijing": "Pekín",
+          "delhi": "Nueva Delhi",
+          "dubai": "Dubái",
+          "moscow": "Moscú",
+          "paris": "Madrid · París · Berlín",
+          "london": "Londres · Canarias",
+          "rio": "Río de Janeiro · Buenos Aires",
+          "newyork": "Nueva York",
+          "chicago": "Chicago · Ciudad de México",
+          "la": "Los Ángeles",
+          "honolulu": "Honolulu"
+        }
+      },
+      "sections": [
+        {
+          "h2": "Cómo usar la cuenta atrás de Año Nuevo",
+          "html": "<ul><li><strong>Pantalla completa (tecla F)</strong>: ponla en la tele o en un monitor y haced la cuenta atrás juntos. En pantalla completa se mantiene la pantalla encendida.</li><li><strong>Último minuto</strong>: los segundos que faltan ocupan toda la pantalla.</li><li><strong>Campana a medianoche</strong>: actívala arriba y sonará tres veces justo a las 00:00. El navegador solo deja reproducir sonido después de un toque, así que hay que activarla cada vez que abras la página.</li><li><strong>A medianoche</strong> la página cambia a una pantalla de celebración y se queda así todo el 1 de enero.</li></ul>"
+        },
+        {
+          "h2": "¿Por qué sincronizar con la hora oficial?",
+          "html": "<p>El reloj del móvil o del ordenador puede desviarse un poco aunque tenga la hora automática, y la televisión o las retransmisiones en directo suelen llegar con unos segundos de retraso. Esta página consulta el servidor de hora de TimerDesk, mide cuánto se desvía tu reloj y cuenta con la hora corregida. La diferencia medida aparece debajo de la cuenta atrás.</p><p>La cuenta atrás va hasta la medianoche en la zona horaria de tu dispositivo. En Canarias el Año Nuevo llega una hora más tarde que en la Península: si abres la página allí, cuenta hasta la medianoche canaria.</p>"
+        },
+        {
+          "h2": "El 1 de enero de %%Y%% cae en %%WD%%",
+          "html": "<p>El día de Año Nuevo de %%Y%% cae en <strong>%%WD%%</strong> y es festivo nacional. Para contar los días hasta otra fecha usa la <a href='../dday-calculator/'>calculadora de días</a>; para exámenes del nuevo año, la <a href='../exam-countdown/'>cuenta regresiva de examen</a>.</p>"
+        },
+        {
+          "h2": "¿Dónde llega antes el Año Nuevo?",
+          "html": "<p>Kiritimati (Kiribati), a UTC+14 junto a la línea internacional de cambio de fecha, es el primer lugar habitado en llegar a la medianoche: las 11:00 del 31 de diciembre en la España peninsular. Le siguen Nueva Zelanda (UTC+13 en verano austral) y el este de Australia (UTC+11); después Asia, Europa y América. La tabla usa el desfase horario de cada ciudad el 1 de enero (en Sídney y Auckland es horario de verano).</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuántos días faltan para Año Nuevo %%Y%%?",
+          "a": "%%TD_TODAY_TXT%% La cuenta atrás de arriba muestra al segundo el tiempo que queda hasta la medianoche del 1 de enero."
+        },
+        {
+          "q": "¿Es exacta la cuenta atrás?",
+          "a": "Mide la diferencia entre el reloj de tu dispositivo y un servidor de hora oficial y la corrige, así que acierta aunque tu reloj vaya unos segundos adelantado o atrasado. El error restante suele rondar 0,1 segundos (la mitad del tiempo de ida y vuelta de la conexión). Si no hay conexión con el servidor, usa el reloj del dispositivo."
+        },
+        {
+          "q": "¿Cuenta hasta mi medianoche local?",
+          "a": "Sí: cuenta hasta la medianoche del 1 de enero en la zona horaria de tu dispositivo, por ejemplo la hora canaria si estás en Canarias. La tabla muestra cuándo llega el Año Nuevo a otras ciudades, convertido a tu hora."
+        },
+        {
+          "q": "¿Qué país recibe primero el Año Nuevo?",
+          "a": "Kiritimati, en Kiribati (UTC+14), a las 10:00 UTC del 31 de diciembre, es decir, las 11:00 en la España peninsular."
+        }
+      ],
+      "today": {
+        "utc": 1,
+        "fmt": "{w} {d} de {mn}",
+        "wd": [
+          "lunes",
+          "martes",
+          "miércoles",
+          "jueves",
+          "viernes",
+          "sábado",
+          "domingo"
+        ],
+        "months": [
+          "enero",
+          "febrero",
+          "marzo",
+          "abril",
+          "mayo",
+          "junio",
+          "julio",
+          "agosto",
+          "septiembre",
+          "octubre",
+          "noviembre",
+          "diciembre"
+        ],
+        "prefix": "Hoy, {today}: ",
+        "item": "faltan <strong>{n} días</strong> para {name}",
+        "item1": "falta <strong>1 día</strong> para {name}",
+        "sep": "; ",
+        "suffix": ".",
+        "dayof": "¡Feliz Año Nuevo! Hoy es {today}.",
+        "name": "el Año Nuevo %%Y%%"
+      }
+    },
     "study-stopwatch": {
       "nav": "Cronómetro de estudio",
       "icon": "⏱️",

@@ -630,6 +630,124 @@
         }
       ]
     },
+    "new-year-countdown": {
+      "nav": "Silvester-Countdown",
+      "icon": "🎆",
+      "group": "timer",
+      "card": "Wie lange noch bis Mitternacht am 1. Januar – mit synchronisierter Uhrzeit",
+      "title": "Silvester Countdown %%Y%% – Wie lange noch bis Neujahr? (synchronisierte Uhr)",
+      "description": "Kostenloser Silvester-Countdown für %%Y%%: Tage, Stunden, Minuten und Sekunden bis Mitternacht am 1. Januar, abgeglichen mit einem Zeitserver. Große Sekunden in der letzten Minute, Glocke um Mitternacht und Neujahrszeiten der Weltstädte.",
+      "h1": "Silvester Countdown %%Y%% – Wie lange noch bis Neujahr?",
+      "lead": "Zeigt sekundengenau, wie lange es noch bis Mitternacht am 1. Januar %%Y%% dauert. Handy- und Computeruhren gehen oft ein paar Sekunden falsch – diese Seite misst die Abweichung gegenüber einem Zeitserver und gleicht sie aus.",
+      "ui": {
+        "title": "Bis {y}",
+        "happyTitle": "Neujahr {y}",
+        "happyMsg": "Frohes neues Jahr!",
+        "days": "Tage",
+        "hours": "Std.",
+        "minutes": "Min.",
+        "seconds": "Sek.",
+        "soundOff": "🔕 Glocke um Mitternacht: aus",
+        "soundOn": "🔔 Glocke um Mitternacht: an",
+        "syncing": "Abgleich mit der Normalzeit …",
+        "synced": "Mit der Normalzeit abgeglichen (deine Uhr wich um {s} s ab)",
+        "syncFail": "Zeitserver nicht erreichbar – es zählt die Uhr dieses Geräts",
+        "worldH": "Wann die Weltstädte ins neue Jahr starten",
+        "colCity": "Stadt",
+        "colLocal": "Deine Uhrzeit",
+        "colLeft": "Noch",
+        "celebrated": "Schon Neujahr",
+        "dh": "{d} T {h} Std.",
+        "cities": {
+          "kiritimati": "Kiritimati (Kiribati)",
+          "auckland": "Auckland",
+          "sydney": "Sydney",
+          "seoul": "Seoul",
+          "tokyo": "Tokio",
+          "beijing": "Peking",
+          "delhi": "Neu-Delhi",
+          "dubai": "Dubai",
+          "moscow": "Moskau",
+          "paris": "Berlin · Wien · Zürich",
+          "london": "London",
+          "rio": "Rio de Janeiro",
+          "newyork": "New York",
+          "chicago": "Chicago",
+          "la": "Los Angeles",
+          "honolulu": "Honolulu"
+        }
+      },
+      "sections": [
+        {
+          "h2": "So nutzt du den Silvester-Countdown",
+          "html": "<ul><li><strong>Vollbild (Taste F)</strong>: auf Fernseher oder Monitor zeigen und gemeinsam runterzählen. Im Vollbild bleibt der Bildschirm an.</li><li><strong>Letzte Minute</strong>: die restlichen Sekunden füllen den ganzen Bildschirm.</li><li><strong>Glocke um Mitternacht</strong>: oben einschalten, dann läutet es um 0:00 Uhr dreimal. Browser spielen Ton erst nach einem Antippen ab – deshalb bei jedem Öffnen der Seite neu einschalten.</li><li><strong>Um Mitternacht</strong> wechselt die Seite zum Feierbildschirm und bleibt den ganzen 1. Januar so.</li></ul>"
+        },
+        {
+          "h2": "Warum mit der Normalzeit abgleichen?",
+          "html": "<p>Handy- und Computeruhren können trotz automatischer Zeit leicht abweichen, und Fernsehen oder Livestreams kommen oft ein paar Sekunden verzögert an. Diese Seite fragt den Zeitserver von TimerDesk ab, misst die Abweichung deiner Uhr und zählt mit der korrigierten Zeit. Die gemessene Abweichung steht unter dem Countdown.</p><p>Gezählt wird bis Mitternacht in der Zeitzone deines Geräts – in Deutschland, Österreich und der Schweiz also bis 0:00 Uhr MEZ.</p>"
+        },
+        {
+          "h2": "Der 1. Januar %%Y%% ist ein %%WD%%",
+          "html": "<p>Neujahr %%Y%% fällt auf einen <strong>%%WD%%</strong> und ist in allen Bundesländern ein gesetzlicher Feiertag. Tage bis zu einem anderen Datum zählt der <a href='../dday-calculator/'>Tagerechner</a>, Prüfungen im neuen Jahr der <a href='../exam-countdown/'>Prüfungs-Countdown</a>.</p>"
+        },
+        {
+          "h2": "Wo beginnt das neue Jahr zuerst?",
+          "html": "<p>Kiritimati (Kiribati) liegt mit UTC+14 direkt westlich der Datumsgrenze und erreicht als erster bewohnter Ort Mitternacht – um 11:00 Uhr MEZ am 31. Dezember. Danach folgen Neuseeland (UTC+13 im Südsommer) und Ostaustralien (UTC+11), dann Asien, Europa und Amerika. Die Tabelle nutzt den Zeitversatz jeder Stadt am 1. Januar (in Sydney und Auckland gilt Sommerzeit).</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie viele Tage noch bis Neujahr %%Y%%?",
+          "a": "%%TD_TODAY_TXT%% Der Countdown oben zeigt sekundengenau, wie lange es noch bis Mitternacht am 1. Januar dauert."
+        },
+        {
+          "q": "Wie genau ist der Countdown?",
+          "a": "Er misst die Abweichung zwischen deiner Geräteuhr und einem Zeitserver und gleicht sie aus – er stimmt also auch, wenn deine Uhr ein paar Sekunden falsch geht. Der Restfehler liegt meist bei etwa 0,1 Sekunden (die Hälfte der Netzwerk-Laufzeit). Ist der Server nicht erreichbar, zählt die Geräteuhr."
+        },
+        {
+          "q": "Zählt er bis zu meiner lokalen Mitternacht?",
+          "a": "Ja, bis Mitternacht am 1. Januar in der Zeitzone deines Geräts. Die Tabelle zeigt, wann andere Weltstädte Mitternacht erreichen – umgerechnet in deine Uhrzeit."
+        },
+        {
+          "q": "Welches Land feiert Neujahr zuerst?",
+          "a": "Kiritimati in Kiribati (UTC+14), um 10:00 UTC am 31. Dezember – das ist 11:00 Uhr in Deutschland."
+        }
+      ],
+      "today": {
+        "utc": 1,
+        "fmt": "{w}, {d}. {mn}",
+        "wd": [
+          "Montag",
+          "Dienstag",
+          "Mittwoch",
+          "Donnerstag",
+          "Freitag",
+          "Samstag",
+          "Sonntag"
+        ],
+        "months": [
+          "Januar",
+          "Februar",
+          "März",
+          "April",
+          "Mai",
+          "Juni",
+          "Juli",
+          "August",
+          "September",
+          "Oktober",
+          "November",
+          "Dezember"
+        ],
+        "prefix": "Heute, {today}: ",
+        "item": "noch <strong>{n} Tage</strong> bis {name}",
+        "item1": "noch <strong>1 Tag</strong> bis {name}",
+        "sep": "; ",
+        "suffix": ".",
+        "dayof": "Frohes neues Jahr! Heute ist {today}.",
+        "name": "Neujahr %%Y%%"
+      }
+    },
     "study-stopwatch": {
       "nav": "Lern-Stoppuhr",
       "icon": "⏱️",

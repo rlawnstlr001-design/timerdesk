@@ -276,7 +276,7 @@ def next_round(t, exam, name=None):
     ds = exam["dates"]
     x = next((x for x in ds if datetime.date.fromisoformat(x["date"]) >= now), ds[-1])
     d = datetime.date.fromisoformat(x["date"])
-    f = lambda s: s.format(m=d.month, d=d.day, w=wd[d.weekday()])
+    f = lambda s: s.format(m=d.month, d=d.day, w=wd[d.weekday()], t=x.get("title", ""))  # {t} = 회차 이름(공휴일 이름 등)
     out = dict(exam, date=x["date"], time=x.get("time", exam.get("time", "")), title=f(exam["titleTpl"]), wd=list(wd))
     return out, (f(name) if name else out["title"])
 
