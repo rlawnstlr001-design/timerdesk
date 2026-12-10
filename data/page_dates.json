@@ -464,32 +464,40 @@
 "date": "2026-12-07"
 },
 "/ko/exam-countdown/": {
-"hash": "cc731a158a4d",
-"date": "2026-12-07"
+"hash": "f3d0e8ec3f7f",
+"date": "2026-12-10"
+},
+"/ko/exam-countdown/gineungsa/": {
+"hash": "a5c5aaeed7ca",
+"date": "2026-12-10"
+},
+"/ko/exam-countdown/gisa/": {
+"hash": "54fd9c91b42a",
+"date": "2026-12-10"
 },
 "/ko/exam-countdown/gongmuwon-9/": {
-"hash": "047b10c4497e",
-"date": "2026-12-07"
+"hash": "186ace6ae7a6",
+"date": "2026-12-10"
 },
 "/ko/exam-countdown/hanneung/": {
-"hash": "bf4de2fb03aa",
-"date": "2026-12-07"
+"hash": "7504bd41d90a",
+"date": "2026-12-10"
 },
 "/ko/exam-countdown/holidays-2027/": {
-"hash": "fa13ea8d19f9",
-"date": "2026-12-07"
+"hash": "39f9a7cc16f4",
+"date": "2026-12-10"
 },
 "/ko/exam-countdown/jeongsi/": {
-"hash": "9ae3d876763c",
-"date": "2026-12-07"
+"hash": "83ce106e9d01",
+"date": "2026-12-10"
 },
 "/ko/exam-countdown/score/": {
-"hash": "669a206bb8be",
-"date": "2026-12-07"
+"hash": "36a395d629a6",
+"date": "2026-12-10"
 },
 "/ko/exam-countdown/toeic/": {
-"hash": "f19619007bcc",
-"date": "2026-12-07"
+"hash": "49b64b9d4316",
+"date": "2026-12-10"
 },
 "/ko/exam-timer/": {
 "hash": "8bb393f8bd43",
